@@ -91,12 +91,34 @@ sendo o do desmatamento.
 ## 6. Principal ameaça à identificação
 
 A queda começa em **2009**, não em 2006. Em 2008 entraram em vigor outras políticas: a data de corte revisada da própria
-moratória, a lista de municípios prioritários do PPCDAm (municipal — absorvida pelos EF município × ano no desenho da divisa) e a
-restrição de crédito rural no bioma Amazônia (Resolução CMN/BACEN nº 3.545/2008 — **conferir alcance**), que, por ser definida
-pelo bioma do imóvel, **não** é absorvida pelos efeitos fixos. Separar a moratória da restrição de crédito é o desafio central;
-caminhos: (i) explorar a exposição às *tradings* signatárias (Trase), que varia dentro da Amazônia; (ii) comparar áreas aptas e
-não aptas à soja dentro da parte amazônica (o crédito vale para toda atividade; a moratória, só para soja); (iii) usar o
-desmatamento para soja versus para pastagem como resultado.
+moratória, a lista de municípios prioritários do PPCDAm e a restrição de crédito rural no bioma Amazônia (Resolução CMN nº
+3.545/2008).
+
+**Resolução 3.545** (Assunção, Gandour e Rocha, 2013, sumário executivo em `referencias/`): publicada em 29/02/2008, opcional a
+partir de 01/05/2008 e obrigatória a partir de 01/07/2008; condiciona o crédito rural oficial à comprovação de regularidade
+ambiental, fundiária e do estabelecimento; vale para **todos os estabelecimentos de municípios total ou parcialmente no bioma
+Amazônia**; Pronaf com exigências menores ou isenção. Os autores estimam R$ 2,9 bilhões a menos de crédito em 2008–2011 e
+~2.700 km² de desmatamento evitado em 2009–2011, com efeito **só em municípios predominantemente pecuaristas**.
+
+Consequência para o desenho da divisa: como a restrição foi aplicada **por município** (todos os 92 municípios da divisa estão
+parcialmente no bioma), ela atinge as duas partes de cada município e é **absorvida pelos EF município × ano**. Resta a
+possibilidade de efeito diferencial (a parte amazônica pode ter mais estabelecimentos irregulares), mas a regra de acesso é a mesma.
+
+**Heterogeneidade por atividade** (`03_heterogeneidade_pecuaria.py`; pecuarista = pastagem > 50% da área agropecuária em
+2003–2005; Poisson, 1995–2020):
+
+| Municípios da divisa | N | Coef. | EP | Efeito |
+|---|---|---|---|---|
+| Todos | 92 | −0,898 | 0,123 | −59% |
+| Predominantemente pecuaristas | 81 | −1,006 | 0,138 | −63% |
+| Predominantemente agrícolas | 11 | −0,180 | 0,227 | n.s. |
+| Interação parte amazônica × pós × pecuarista | 92 | −0,827 | 0,257 | p = 0,001 |
+
+A queda se concentra onde predomina a pecuária, o que **não** é o padrão esperado de uma política dirigida à soja. Como o crédito
+é absorvido pelos EF, os candidatos são políticas definidas pela localização do imóvel: monitoramento do DETER e embargos do Ibama
+no bioma Amazônia, acordos da carne (TAC de 2009) e a própria moratória. Conclusão provisória: o desenho da divisa mede o efeito
+conjunto das políticas definidas pelo bioma do imóvel, e não o efeito isolado da moratória. Separá-la exige variação específica da
+soja: aptidão à soja dentro da parte amazônica, exposição às *tradings* (Trase) ou desmatamento convertido em soja como resultado.
 
 ## 7. Próximos passos
 
@@ -112,6 +134,9 @@ desmatamento para soja versus para pastagem como resultado.
 - Heilmayr, R., Rausch, L. L., Munger, J., Gibbs, H. K. (2020). Brazil's Amazon Soy Moratorium reduced deforestation.
   *Nature Food*, 1(12), 801–810. doi:10.1038/s43016-020-00194-5 — dados de replicação: Harvard Dataverse, doi:10.7910/DVN/LE42B1;
   replicação parcial em github.com/Liamxu0106/ASM-replication
+- Assunção, J., Gandour, C., Rocha, R. (2013). Crédito afeta desmatamento? Evidência de uma política de crédito rural na
+  Amazônia. Sumário executivo, CPI/PUC-Rio. Artigo: Assunção, Gandour, Rocha e Rocha (2020), *Economic Journal*, 130(626),
+  290–330. doi:10.1093/ej/uez060
 - Assunção, J., Gandour, C., Rocha, R. (2015). Deforestation slowdown in the Brazilian Amazon: prices or policies?
   *Environment and Development Economics*, 20(6), 697–722. doi:10.1017/S1355770X15000078
 - Gollnow, F., Cammelli, F., Carlson, K., Garrett, R. Gaps in adoption limit the current and potential effectiveness of
