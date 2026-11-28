@@ -198,9 +198,11 @@ fronteira legal, o efeito estimado do bioma cai para −11% a −24%, um limite 
 | `00_baixar_dados.sh` | baixa PAM, MapBiomas, IBGE, mapas de biomas (geobr) e pontos de Heilmayr | `dados/brutos/` |
 | `01a_cobertura.py`, `01_painel.py` | painéis município × ano e município × bioma × ano | `dados/processados/` |
 | `02_analise_preliminar.py` | desenho da divisa com o mapa de 2019, trajetórias, mecanismo | `resultados/resultados_preliminares.json`, figuras |
-| `03_heterogeneidade_pecuaria.py` | heterogeneidade por atividade | saída na tela |
+| `03_heterogeneidade_pecuaria.py` | heterogeneidade por atividade | `resultados/resultados_pecuaria.json` |
 | `04a_heilmayr_pontos.py`, `04_aptidao_soja.py` | pontos de Heilmayr; tripla diferença por aptidão | `resultados/resultados_aptidao.json`, `fig_evento_aptidao.png` |
 | `05a_biomas_2004.py`, `05_divisa_2004.py` | participação nos biomas pelos mapas de 2004 e 2019; fronteira legal × ecológica | `dados/processados/municipios_biomas_2004_2019.csv`, `resultados/resultados_divisa_2004.json` |
+
+Paper em LaTeX: `paper/paper.tex` (PDF em `paper/paper.pdf`). Para regenerar: `python paper/figuras.py && python paper/gera_tabelas.py && cd paper && latexmk -pdf paper.tex` (dentro de `moratoria_soja/`). As tabelas e os números do texto são lidos de `resultados/*.json`.
 
 A tabela de cobertura do MapBiomas (Google Drive) não é baixada por `00_baixar_dados.sh`. O link está na página de estatísticas
 do MapBiomas ("Biomas, estados e municípios — cobertura 30m — coleção 11").
