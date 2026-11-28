@@ -1,11 +1,12 @@
 # Floresta ou política? A queda do desmatamento na divisa Amazônia–Cerrado e a Moratória da Soja
 
-> **Versão atual do paper (`paper/`)**: o paper foi reformulado para usar apenas a **fronteira legal** (mapa de biomas do IBGE
-> de 2004, a da moratória e da Res. 3.545) e mostrar que a queda do desmatamento na parte legalmente amazônica se concentra nos
-> municípios **pecuaristas** (−24% a partir de 2009; nula nos agrícolas; diferença p = 0,046), sem efeito específico na terra apta à
-> soja. Estimativas: `07_fronteira_legal_pecuaria.py` → `resultados/resultados_legal_pecuaria.json`. A comparação entre os mapas
-> de 2004 e 2019 descrita abaixo ficou fora do paper. `06_tripla_soja_2019.py` documenta a tripla diferença com o mapa de 2019
-> (exposição à soja), descartada por pré-tendência.
+> **Versão atual do paper (`paper/`)**: fronteira legal (mapa IBGE 2004) × fronteira da vegetação (mapa IBGE 2019); a queda do
+> desmatamento segue a linha da vegetação, não é específica da terra apta à soja e se concentra em municípios pecuaristas, também
+> na fronteira legal (`07_fronteira_legal_pecuaria.py`: −24% a partir de 2009 nos pecuaristas, nula nos agrícolas). Mecanismo
+> proposto: regras de crédito, de compra de gado e de reserva legal pesam mais sobre a abertura de floresta pela pecuária.
+> Regenerar: `python paper/figuras.py [en]`, `python paper/figuras_pecuaria.py [en]`, `python paper/gera_tabelas.py [en]`,
+> `python paper/gera_tabelas_pecuaria.py [en]` e `latexmk -pdf paper.tex paper_en.tex` em `paper/`.
+> `06_tripla_soja_2019.py` documenta a tripla diferença com o mapa de 2019 (exposição à soja), descartada por pré-tendência.
 
 
 Projeto de pesquisa em andamento.

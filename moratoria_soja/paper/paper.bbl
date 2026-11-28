@@ -1,4 +1,4 @@
-\begin{thebibliography}{19}
+\begin{thebibliography}{23}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -51,6 +51,12 @@ Juliano Assunção, Clarissa Gandour, e Romero Rocha.
   (2):\penalty0 125--156, 2023.
 \newblock \doi{10.1257/app.20200196}.
 
+\bibitem[Burgess et~al.(2018)Burgess, Costa, e Olken]{burgess2018}
+Robin Burgess, Francisco J.~M. Costa, e Benjamin~A. Olken.
+\newblock Wilderness conservation and the reach of the state: Evidence from
+  national borders in the {Amazon}.
+\newblock NBER Working Paper 24861, National Bureau of Economic Research, 2018.
+
 \bibitem[Correia et~al.(2020)Correia, Guimarães, e Zylkin]{correia2020}
 Sergio Correia, Paulo Guimarães, e Thomas Zylkin.
 \newblock Fast {Poisson} estimation with high-dimensional fixed effects.
@@ -82,6 +88,14 @@ Florian Gollnow, Federico Cammelli, Kimberly~M. Carlson, e Rachael~D. Garrett.
   zero-deforestation supply chain policies for soy.
 \newblock Working paper 4006677, SSRN, 2022.
 
+\bibitem[Hargrave e Kis-Katos(2013)]{hargrave2013}
+Jorge Hargrave e Krisztina Kis-Katos.
+\newblock Economic causes of deforestation in the {Brazilian} {Amazon}: A panel
+  data analysis for the 2000s.
+\newblock \emph{Environmental and Resource Economics}, 54\penalty0
+  (4):\penalty0 471--494, 2013.
+\newblock \doi{10.1007/s10640-012-9610-2}.
+
 \bibitem[Heilmayr et~al.(2020)Heilmayr, Rausch, Munger, e Gibbs]{heilmayr2020}
 Robert Heilmayr, Lisa~L. Rausch, Jacob Munger, e Holly~K. Gibbs.
 \newblock Brazil's {Amazon} {Soy} {Moratorium} reduced deforestation.
@@ -93,6 +107,19 @@ Robert Heilmayr, Lisa~L. Rausch, Jacob Munger, e Holly~K. Gibbs.
 \newblock Mapa de biomas do brasil: primeira aproximação. escala 1:5.000.000.
 \newblock Instituto Brasileiro de Geografia e Estatística, Rio de Janeiro,
   2004.
+
+\bibitem[{IBGE}(2019)]{ibge2019}
+{IBGE}.
+\newblock Biomas e sistema costeiro-marinho do {Brasil}: compatível com a
+  escala 1:250.000.
+\newblock Instituto Brasileiro de Geografia e Estatística, Rio de Janeiro
+  (Relatórios Metodológicos, 45), 2019.
+
+\bibitem[Keele e Titiunik(2015)]{keele2015}
+Luke~J. Keele e Rocío Titiunik.
+\newblock Geographic boundaries as regression discontinuities.
+\newblock \emph{Political Analysis}, 23\penalty0 (1):\penalty0 127--155, 2015.
+\newblock \doi{10.1093/pan/mpu014}.
 
 \bibitem[Nepstad et~al.(2014)Nepstad, McGrath, Stickler, Alencar, Azevedo,
   Swette, Bezerra, DiGiano, Shimada, Seroa~da Motta, et~al.]{nepstad2014}
