@@ -1,4 +1,4 @@
-# Floresta ou política? A queda do desmatamento na divisa Amazônia–Cerrado e a Moratória da Soja
+# Floresta ou política? Revisitando a Moratória da Soja
 
 > **Versão atual do paper (`paper/`)**: fronteira legal (mapa IBGE 2004) × fronteira da vegetação (mapa IBGE 2019); a queda do
 > desmatamento segue a linha da vegetação, não é específica da terra apta à soja e se concentra em municípios pecuaristas, também

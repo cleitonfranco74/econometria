@@ -1,6 +1,5 @@
 /*==============================================================================
-  Replicação: "Floresta ou política? A queda do desmatamento na divisa entre
-  Amazônia e Cerrado e a Moratória da Soja"
+  Replicação: "Floresta ou política? Revisitando a Moratória da Soja"
   Franco, Dalfovo e Pegorini (2026)
 
   Requisitos: Stata 15 ou superior; pacotes ppmlhdfe, reghdfe e ftools

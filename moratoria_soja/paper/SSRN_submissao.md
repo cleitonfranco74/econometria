@@ -6,7 +6,7 @@ versão em português.
 
 ## Campos do formulário
 
-**Title:** Forest or Policy? The Decline in Deforestation along the Amazon–Cerrado Border and the Soy Moratorium
+**Title:** Forest or Policy? Revisiting the Soy Moratorium
 
 **Authors (nesta ordem):**
 1. Cleiton Franco — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro — corresponding author

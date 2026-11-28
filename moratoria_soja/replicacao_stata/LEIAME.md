@@ -1,8 +1,6 @@
 # Pacote de replicação em Stata
 
-**Paper:** Franco, C.; Dalfovo, W.; Pegorini, L. (2026). *Floresta ou política? A queda do desmatamento na divisa entre
-Amazônia e Cerrado e a Moratória da Soja* (versão em inglês: *Forest or Policy? The Decline in Deforestation along the
-Amazon–Cerrado Border and the Soy Moratorium*).
+**Paper:** Franco, C.; Dalfovo, W.; Pegorini, L. (2026). *Floresta ou política? Revisitando a Moratória da Soja* (versão em inglês: *Forest or Policy? Revisiting the Soy Moratorium*).
 
 ## Como rodar
 
