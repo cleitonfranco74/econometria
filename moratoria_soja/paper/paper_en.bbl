@@ -1,0 +1,165 @@
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Assunção and Rocha(2019)]{assuncao2019}
+Juliano Assunção and Romero Rocha.
+\newblock Getting greener by going black: the effect of blacklisting
+  municipalities on {Amazon} deforestation.
+\newblock \emph{Environment and Development Economics}, 24\penalty0
+  (2):\penalty0 115--137, 2019.
+\newblock \doi{10.1017/S1355770X18000499}.
+
+\bibitem[Assunção et~al.(2013)Assunção, Gandour, and Rocha]{assuncao2013}
+Juliano Assunção, Clarissa Gandour, and Romero Rocha.
+\newblock Crédito afeta desmatamento? evidência de uma política de crédito
+  rural na {Amazônia}.
+\newblock Sumário executivo, Climate Policy Initiative / PUC-Rio, Rio de
+  Janeiro, 2013.
+
+\bibitem[Assunção et~al.(2015)Assunção, Gandour, and Rocha]{assuncao2015}
+Juliano Assunção, Clarissa Gandour, and Rudi Rocha.
+\newblock Deforestation slowdown in the {Brazilian} {Amazon}: prices or
+  policies?
+\newblock \emph{Environment and Development Economics}, 20\penalty0
+  (6):\penalty0 697--722, 2015.
+\newblock \doi{10.1017/S1355770X15000078}.
+
+\bibitem[Assunção et~al.(2020)Assunção, Gandour, Rocha, and
+  Rocha]{assuncao2020}
+Juliano Assunção, Clarissa Gandour, Romero Rocha, and Rudi Rocha.
+\newblock The effect of rural credit on deforestation: Evidence from the
+  {Brazilian} {Amazon}.
+\newblock \emph{Economic Journal}, 130\penalty0 (626):\penalty0 290--330, 2020.
+\newblock \doi{10.1093/ej/uez060}.
+
+\bibitem[Assunção et~al.(2023)Assunção, Gandour, and Rocha]{assuncao2023}
+Juliano Assunção, Clarissa Gandour, and Romero Rocha.
+\newblock {DETER}-ing deforestation in the {Amazon}: Environmental monitoring
+  and law enforcement.
+\newblock \emph{American Economic Journal: Applied Economics}, 15\penalty0
+  (2):\penalty0 125--156, 2023.
+\newblock \doi{10.1257/app.20200196}.
+
+\bibitem[Burgess et~al.(2018)Burgess, Costa, and Olken]{burgess2018}
+Robin Burgess, Francisco J.~M. Costa, and Benjamin~A. Olken.
+\newblock Wilderness conservation and the reach of the state: Evidence from
+  national borders in the {Amazon}.
+\newblock NBER Working Paper 24861, National Bureau of Economic Research, 2018.
+
+\bibitem[Correia et~al.(2020)Correia, Guimarães, and Zylkin]{correia2020}
+Sergio Correia, Paulo Guimarães, and Thomas Zylkin.
+\newblock Fast {Poisson} estimation with high-dimensional fixed effects.
+\newblock \emph{Stata Journal}, 20\penalty0 (1):\penalty0 95--115, 2020.
+\newblock \doi{10.1177/1536867X20909691}.
+
+\bibitem[Gibbs et~al.(2015)Gibbs, Rausch, Munger, Schelly, Morton, Noojipady,
+  Soares-Filho, Barreto, Micol, and Walker]{gibbs2015}
+Holly~K. Gibbs, Lisa Rausch, Jacob Munger, Ian Schelly, Douglas~C. Morton,
+  Praveen Noojipady, Britaldo Soares-Filho, Paulo Barreto, Laurent Micol, and
+  Nathalie~F. Walker.
+\newblock Brazil's soy moratorium.
+\newblock \emph{Science}, 347\penalty0 (6220):\penalty0 377--378, 2015.
+\newblock \doi{10.1126/science.aaa0181}.
+
+\bibitem[Gollnow et~al.(2022)Gollnow, Cammelli, Carlson, and
+  Garrett]{gollnow2022}
+Florian Gollnow, Federico Cammelli, Kimberly~M. Carlson, and Rachael~D.
+  Garrett.
+\newblock Gaps in adoption limit the current and potential effectiveness of
+  zero-deforestation supply chain policies for soy.
+\newblock Working paper 4006677, SSRN, 2022.
+
+\bibitem[Hargrave and Kis-Katos(2013)]{hargrave2013}
+Jorge Hargrave and Krisztina Kis-Katos.
+\newblock Economic causes of deforestation in the {Brazilian} {Amazon}: A panel
+  data analysis for the 2000s.
+\newblock \emph{Environmental and Resource Economics}, 54\penalty0
+  (4):\penalty0 471--494, 2013.
+\newblock \doi{10.1007/s10640-012-9610-2}.
+
+\bibitem[Heilmayr et~al.(2020)Heilmayr, Rausch, Munger, and
+  Gibbs]{heilmayr2020}
+Robert Heilmayr, Lisa~L. Rausch, Jacob Munger, and Holly~K. Gibbs.
+\newblock Brazil's {Amazon} {Soy} {Moratorium} reduced deforestation.
+\newblock \emph{Nature Food}, 1\penalty0 (12):\penalty0 801--810, 2020.
+\newblock \doi{10.1038/s43016-020-00194-5}.
+
+\bibitem[{IBGE}(2004)]{ibge2004}
+{IBGE}.
+\newblock Mapa de biomas do brasil: primeira aproximação. escala 1:5.000.000.
+\newblock Instituto Brasileiro de Geografia e Estatística, Rio de Janeiro,
+  2004.
+
+\bibitem[{IBGE}(2019)]{ibge2019}
+{IBGE}.
+\newblock Biomas e sistema costeiro-marinho do {Brasil}: compatível com a
+  escala 1:250.000.
+\newblock Instituto Brasileiro de Geografia e Estatística, Rio de Janeiro
+  (Relatórios Metodológicos, 45), 2019.
+
+\bibitem[Keele and Titiunik(2015)]{keele2015}
+Luke~J. Keele and Rocío Titiunik.
+\newblock Geographic boundaries as regression discontinuities.
+\newblock \emph{Political Analysis}, 23\penalty0 (1):\penalty0 127--155, 2015.
+\newblock \doi{10.1093/pan/mpu014}.
+
+\bibitem[Nepstad et~al.(2014)Nepstad, McGrath, Stickler, Alencar, Azevedo,
+  Swette, Bezerra, DiGiano, Shimada, Seroa~da Motta, et~al.]{nepstad2014}
+Daniel Nepstad, David McGrath, Claudia Stickler, Ane Alencar, Andrea Azevedo,
+  Briana Swette, Tathiana Bezerra, Maria DiGiano, João Shimada, Ronaldo
+  Seroa~da Motta, et~al.
+\newblock Slowing {Amazon} deforestation through public policy and
+  interventions in beef and soy supply chains.
+\newblock \emph{Science}, 344\penalty0 (6188):\penalty0 1118--1123, 2014.
+\newblock \doi{10.1126/science.1248525}.
+
+\bibitem[Pereira et~al.(2019)Pereira, Gonçalves, et~al.]{geobr}
+Rafael H.~M. Pereira, Caio~Nogueira Gonçalves, et~al.
+\newblock geobr: Download official spatial data sets of {Brazil}.
+\newblock Instituto de Pesquisa Econômica Aplicada (Ipea). Pacote de software,
+  2019.
+
+\bibitem[{Projeto MapBiomas}(2026)]{mapbiomas2025}
+{Projeto MapBiomas}.
+\newblock Coleção 11 da série anual de mapas de cobertura e uso da terra do
+  {Brasil}.
+\newblock \url{https://brasil.mapbiomas.org}, 2026.
+
+\bibitem[Rudorff et~al.(2011)Rudorff, Adami, Aguiar, Moreira, Mello, Fabiani,
+  Amaral, and Pires]{rudorff2011}
+Bernardo F.~T. Rudorff, Marcos Adami, Daniel~A. Aguiar, Maurício~A. Moreira,
+  Marcio~P. Mello, Leandro Fabiani, Daniel~F. Amaral, and Bernardo~M. Pires.
+\newblock The soy moratorium in the {Amazon} biome monitored by remote sensing
+  images.
+\newblock \emph{Remote Sensing}, 3\penalty0 (1):\penalty0 185--202, 2011.
+\newblock \doi{10.3390/rs3010185}.
+
+\bibitem[Santos~Silva and Tenreyro(2006)]{santossilva2006}
+J.~M.~C. Santos~Silva and Silvana Tenreyro.
+\newblock The log of gravity.
+\newblock \emph{Review of Economics and Statistics}, 88\penalty0 (4):\penalty0
+  641--658, 2006.
+\newblock \doi{10.1162/rest.88.4.641}.
+
+\bibitem[Soares-Filho et~al.(2014)Soares-Filho, Rajão, Macedo, Carneiro,
+  Costa, Coe, Rodrigues, and Alencar]{soaresfilho2014}
+Britaldo Soares-Filho, Raoni Rajão, Marcia Macedo, Arnaldo Carneiro, William
+  Costa, Michael Coe, Hermann Rodrigues, and Ane Alencar.
+\newblock Cracking {Brazil's} {Forest} {Code}.
+\newblock \emph{Science}, 344\penalty0 (6182):\penalty0 363--364, 2014.
+\newblock \doi{10.1126/science.1246663}.
+
+\bibitem[Souza et~al.(2020)Souza, Shimbo, Rosa, Parente, Alencar,
+  et~al.]{souza2020}
+Carlos~M. Souza, Julia~Z. Shimbo, Marcos~R. Rosa, Leandro~L. Parente, Ane~A.
+  Alencar, et~al.
+\newblock Reconstructing three decades of land use and land cover changes in
+  {Brazilian} biomes with {Landsat} archive and {Earth} {Engine}.
+\newblock \emph{Remote Sensing}, 12\penalty0 (17):\penalty0 2735, 2020.
+\newblock \doi{10.3390/rs12172735}.
+
+\end{thebibliography}
