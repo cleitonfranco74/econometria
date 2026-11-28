@@ -1,5 +1,13 @@
 # Floresta ou política? A queda do desmatamento na divisa Amazônia–Cerrado e a Moratória da Soja
 
+> **Versão atual do paper (`paper/`)**: o paper foi reformulado para usar apenas a **fronteira legal** (mapa de biomas do IBGE
+> de 2004, a da moratória e da Res. 3.545) e mostrar que a queda do desmatamento na parte legalmente amazônica se concentra nos
+> municípios **pecuaristas** (−24% a partir de 2009; nula nos agrícolas; diferença p = 0,046), sem efeito específico na terra apta à
+> soja. Estimativas: `07_fronteira_legal_pecuaria.py` → `resultados/resultados_legal_pecuaria.json`. A comparação entre os mapas
+> de 2004 e 2019 descrita abaixo ficou fora do paper. `06_tripla_soja_2019.py` documenta a tripla diferença com o mapa de 2019
+> (exposição à soja), descartada por pré-tendência.
+
+
 Projeto de pesquisa em andamento.
 
 **Pergunta central:** a queda do desmatamento na divisa entre Amazônia e Cerrado depois de 2006 seguiu a **fronteira legal**

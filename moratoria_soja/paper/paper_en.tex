@@ -21,7 +21,7 @@
 \input{tabs_en/numeros}
 \makeatletter\let\tabinput\@@input\makeatother
 
-\title{\textbf{Forest or Policy? The Decline in Deforestation along the Amazon--Cerrado Border and the Soy Moratorium}}
+\title{\textbf{Where Did the Moratorium's Boundary Matter? Deforestation, Cattle and Soy along the Legal Amazon--Cerrado Border}}
 \author{Cleiton Franco\thanks{Universidade do Estado de Mato Grosso (UNEMAT), Inovapro. Corresponding author.}
 \and Wylmor Dalfovo\thanks{Universidade do Estado de Mato Grosso (UNEMAT), Inovapro.}
 \and Lindomar Pegorini\thanks{Universidade do Estado de Mato Grosso (UNEMAT), Inovapro.}}
@@ -32,10 +32,10 @@
 \thispagestyle{empty}
 
 \begin{abstract}
-\noindent The Soy Moratorium bans the purchase of soy grown on land deforested within the Amazon biome, as delimited by the 2004 biome map of the Brazilian Institute of Geography and Statistics (IBGE). Studies that compare the two sides of the Amazon--Cerrado border attribute to the moratorium the sharp decline in deforestation observed on the Amazon side after 2006. This paper shows that this comparison conflates the legal boundary of the policy with the ecological boundary between forest and savanna. We exploit IBGE's 2019 revision of the biome map, which shifted the border by an average of \deltamedio{} percentage points of the area of border municipalities, to separate the two boundaries. Using MapBiomas data and the 2019 delimitation, deforestation in the Amazon portion of border municipalities falls by \efprinc\% relative to the Cerrado portion. Using the legal 2004 delimitation, the decline shrinks to \efpontos--\efpontosest\%. At the municipality level, the decline tracks the Amazon share under the 2019 map, not under the 2004 map. The decline is also no larger on land suitable for soy and is concentrated in cattle-ranching municipalities. The results indicate that most of the decline attributed to the moratorium reflects a fall in forest clearing common to other policies, and that the moratorium's own effect is much smaller than biome-based designs suggest.
+\noindent The Soy Moratorium and the 2008 rural credit rules use the Amazon biome, as delimited by the 2004 map of the Brazilian Institute of Geography and Statistics (IBGE), as their legal boundary. This paper examines what happened to deforestation on both sides of this boundary in the \ndiv{} municipalities it crosses, using a sample of \npontos{} native-vegetation points followed from 2001 to 2016. Comparing the legal Amazon portion and the Cerrado portion of the same municipality, deforestation in the Amazon portion falls by \efA\% after 2006 and by \efAsem\% when 2001 is excluded. The decline is concentrated in municipalities dominated by cattle ranching: from 2009 onward, it is \efApecnove\% in cattle-ranching municipalities and nil in cropland municipalities, where soy covers \soja\% of agricultural area. Nor is the decline larger on land suitable for soy. At the municipality level, the legal Amazon share reduces deforestation only where cattle ranching dominates. The results indicate that the legal boundary mattered mainly for cattle expansion, not for soy, suggesting that rules conditioning credit and cattle purchases on environmental compliance played a larger role than the moratorium itself.
 
 \vspace{0.6em}
-\noindent\textbf{Keywords}: Soy Moratorium; deforestation; Amazon; Cerrado; geographic boundaries; difference-in-differences.
+\noindent\textbf{Keywords}: Soy Moratorium; deforestation; cattle ranching; Amazon; Cerrado; difference-in-differences.
 
 \noindent\textbf{JEL codes}: Q23; Q56; Q15; Q18; C23.
 \end{abstract}
@@ -45,171 +45,147 @@
 
 \section{Introduction}
 
-Deforestation in the Brazilian Amazon fell by more than 70\% between 2004 and 2012, and the Soy Moratorium, signed in 2006 by grain traders, is often listed among the causes of this decline \citep{nepstad2014,gibbs2015}. The moratorium bars signatories from buying soy grown on land in the Amazon biome deforested after a cutoff date, and its geographic scope is the biome as defined by IBGE's 2004 map \citep{ibge2004}. Because the Cerrado is not covered, the border between the two biomes offers a natural comparison: nearby land, with similar climate and markets, only part of which is subject to the rule. \citet{heilmayr2020} exploit this comparison and estimate that the moratorium substantially reduced deforestation in the Amazon.
+Deforestation in the Brazilian Amazon fell by more than 70\% between 2004 and 2012. The policies associated with this decline include the Soy Moratorium, signed in 2006 by grain traders, the restriction of rural credit in the Amazon biome in 2008, zero-deforestation agreements in the beef supply chain from 2009, and satellite-guided enforcement \citep{nepstad2014,gibbs2015,assuncao2015}. The moratorium and the credit restriction share an institutional feature: they apply to the Amazon biome as delimited by IBGE's 2004 map \citep{ibge2004}. Because the neighboring Cerrado is not covered, the border between the two biomes is a legal boundary separating nearby land with similar climate and markets.
 
-The comparison between biomes, however, combines two contrasts. The border separates a legal rule, but it also separates two landscapes. Forest dominates the Amazon side; savanna dominates the Cerrado side. Forest and savanna differ in much more than the moratorium. The DETER satellite alert system, which guided environmental enforcement from 2004 onward, detects the removal of forest cover \citep{assuncao2023}; the list of priority municipalities, land embargoes and pressure on forest clearing also intensified in the period \citep{assuncao2015,assuncao2019}. A larger decline on the Amazon side may reflect any policy or trend that affects forest more than savanna, not necessarily the moratorium.
+This boundary has been used to evaluate the moratorium. \citet{heilmayr2020} compare deforestation on both sides and conclude that the moratorium substantially reduced it. The comparison, however, does not by itself reveal which activity responded. The moratorium covers only soy; the other rules also cover cattle ranching, the main driver of land clearing in the Amazon \citep{gibbs2016,alixgarcia2017,assuncao2020}. If the decline in deforestation at the legal boundary were due to the moratorium, it should be concentrated where soy matters and on land suitable for soy.
 
-This paper proposes a way to separate the two contrasts. In 2019, IBGE released a new biome map, at the 1:250,000 scale, that redrew the Amazon--Cerrado border to better follow vegetation \citep{ibge2019}. The moratorium and the rural credit restriction of Resolution CMN 3,545/2008 kept using the 2004 delimitation. In border municipalities, the Amazon share changes by an average of \deltamedio{} percentage points between the two maps, and in some municipalities land that is legally Cerrado is Amazon forest under the new map, and vice versa (Figure~\ref{fig:mapa}). If the moratorium explains the decline, the decline should follow the 2004 legal boundary. If it reflects vegetation type, it should follow the 2019 ecological boundary, even after controlling for the legal boundary.
+This paper examines where the legal boundary mattered. We use the native-vegetation point sample of \citet{heilmayr2020}, whose biome classification follows the 2004 map, and compare the legal Amazon portion and the Cerrado portion of each of the \ndiv{} municipalities crossed by the boundary, before and after the policies. Municipality-by-year fixed effects absorb everything common to both portions of the same municipality. We then split municipalities by their dominant activity before the moratorium: \npec{} cattle-ranching municipalities, where pasture covers on average \pasp\% of agricultural area, and \nagr{} cropland municipalities, where soy covers \soja\%.
 
-The results support the second hypothesis. Using MapBiomas \citep{souza2020,mapbiomas2025}, which splits each municipality into portions using the 2019 map, primary deforestation in the Amazon portion of border municipalities falls by \efprinc\% after 2006, with no pre-trend. When the portions are defined by the 2004 legal map, using the point sample of \citet{heilmayr2020}, the decline shrinks to \efpontos--\efpontosest\%. At the municipality level, when the Amazon shares under both maps enter the regression together, only the 2019 share predicts the decline. Two further tests support this reading: the decline is not larger on land suitable for soy, as it should be if the moratorium were the mechanism, and it is concentrated in municipalities dominated by cattle ranching.
+There are three results. First, deforestation in the legal Amazon portion falls relative to the Cerrado portion: by \efA\% after 2006 and by \efAsem\% without 2001. Second, the decline is concentrated in cattle-ranching municipalities. From 2009 onward, it is \efApecnove\% in these municipalities and nil in cropland municipalities, and the difference between groups is significant ($p=\pintnove$). Third, the decline is not larger on soy-suitable land. A complementary municipality-level design points the same way: the legal Amazon share reduces deforestation only where cattle ranching dominates.
 
-The paper contributes to three literatures. First, it reassesses the size of the Soy Moratorium's effect \citep{rudorff2011,gibbs2015,heilmayr2020,gollnow2022} and suggests that an important part of the decline attributed to it in biome-based designs reflects other factors. Second, it speaks to the literature on command-and-control and credit policies in the Amazon \citep{hargrave2013,assuncao2015,assuncao2019,assuncao2020,assuncao2023}, by showing that the decline follows a boundary consistent with those policies. Third, it contributes to the literature on geographic boundaries as an identification strategy \citep{keele2015,burgess2018}, by using the revision of an administrative boundary to separate the effect of the rule from the effect of the landscape that the boundary also separates.
+The paper contributes to two literatures. For the evaluation of the Soy Moratorium \citep{rudorff2011,gibbs2015,heilmayr2020,gollnow2022}, it shows that the decline in deforestation at the legal boundary does not have the pattern expected from a soy-targeted policy. For the literature on credit and supply-chain policies in cattle ranching \citep{gibbs2016,alixgarcia2017,assuncao2020}, it shows that the legal boundary mattered precisely where cattle ranching dominates, consistent with rules that condition credit and cattle purchases on a property's environmental compliance.
 
-Section~\ref{sec:contexto} describes the policies and the biome delimitations. Section~\ref{sec:dados} presents the data and Section~\ref{sec:estrategia} the empirical strategy. Section~\ref{sec:resultados} reports the results, Section~\ref{sec:mecanismos} examines mechanisms, Section~\ref{sec:discussao} discusses limitations, and Section~\ref{sec:conclusao} concludes.
+Section~\ref{sec:contexto} describes the policies and the legal boundary. Section~\ref{sec:dados} presents the data and Section~\ref{sec:estrategia} the empirical strategy. Section~\ref{sec:resultados} reports the results, Section~\ref{sec:discussao} discusses mechanisms and limitations, and Section~\ref{sec:conclusao} concludes.
 
 \section{Institutional background}\label{sec:contexto}
 
-\subsection{The Soy Moratorium}
+\subsection{The legal boundary}
 
-The Soy Moratorium was announced in July 2006 by the Brazilian Association of Vegetable Oil Industries (Abiove) and the National Association of Cereal Exporters (Anec), following campaigns by environmental organizations. Signatories committed not to buy soy produced on land in the Amazon biome deforested after the cutoff date. Compliance is verified through satellite monitoring of deforestation polygons and soy fields in the biome \citep{rudorff2011}. When the moratorium was renewed indefinitely in 2016, the cutoff date became July 2008, the same as in the Forest Code \citep{heilmayr2020}. The moratorium applies only to soy and only to signatory buyers.
+IBGE's first biome map, published in 2004 at the 1:5,000,000 scale, became the reference for policies that distinguish the Amazon from the Cerrado \citep{ibge2004}. The border between the two biomes crosses Rondônia, Mato Grosso, Tocantins, Pará and Maranhão (Figure~\ref{fig:mapa}). It does not coincide with the Legal Amazon, a broader administrative region that includes parts of the Cerrado.
+
+\subsection{Policies defined by the boundary}
+
+\paragraph{Soy Moratorium.} Announced in July 2006 by the Brazilian Association of Vegetable Oil Industries (Abiove) and the National Association of Cereal Exporters (Anec), the moratorium commits signatories not to buy soy grown on land in the Amazon biome deforested after the cutoff date. Compliance is verified by satellite \citep{rudorff2011}. When the moratorium was renewed indefinitely in 2016, the cutoff date became July 2008 \citep{heilmayr2020}. The moratorium applies only to soy.
+
+\paragraph{Rural credit restriction.} Resolution CMN 3,545, of February 2008, made official rural credit in the Amazon biome conditional on proof of environmental, land-title and establishment compliance; the requirement became mandatory in July 2008 and covered establishments in municipalities wholly or partly located in the biome \citep{assuncao2013}. \citet{assuncao2020} estimate that the measure reduced credit and deforestation, with effects concentrated in municipalities where cattle ranching is the main activity.
 
 \subsection{Other policies in the period}
 
-Between 2004 and 2008, the federal government implemented a set of deforestation control policies under the Action Plan for the Prevention and Control of Deforestation in the Legal Amazon (PPCDAm). The DETER system began producing near-real-time alerts of forest removal, used to target enforcement operations by Ibama, the federal environmental agency \citep{assuncao2023}. In 2008, the Ministry of the Environment began publishing a list of priority municipalities, subject to stricter enforcement and additional restrictions \citep{assuncao2019}. In the same year, Resolution CMN 3,545 made official rural credit in the Amazon biome conditional on proof of environmental and land-title compliance; the requirement became mandatory in July 2008 and applied to all establishments in municipalities wholly or partly located in the biome \citep{assuncao2013,assuncao2020}. Unlike the moratorium, these policies are not limited to soy.
-
-Table~\ref{tab:politicas} summarizes the geographic unit of each policy. This detail is central to the empirical design. The priority list and the credit restriction were applied by municipality. In border municipalities, they affect both parts of the territory equally and are absorbed by municipality-by-year fixed effects. The moratorium, in contrast, depends on where a property lies relative to the 2004 legal boundary. DETER responds to forest removal, whose distribution follows vegetation, not an administrative line.
+From 2009, zero-deforestation agreements in the beef supply chain, signed by meatpackers with the Federal Public Prosecutor's Office and environmental organizations, required cattle suppliers to be registered and free of recent deforestation or embargoes \citep{gibbs2016,alixgarcia2017}. In the same period, the DETER system began guiding Ibama's enforcement with alerts of forest removal \citep{assuncao2023}, and the Ministry of the Environment began publishing a list of priority municipalities \citep{assuncao2019}. Table~\ref{tab:politicas} summarizes the scope of each policy.
 
 \begin{table}[H]\centering\small
-\caption{Geographic unit of deforestation control policies}\label{tab:politicas}
-\begin{tabularx}{\linewidth}{lXX}
+\caption{Deforestation control policies and their scope}\label{tab:politicas}
+\begin{tabularx}{\linewidth}{lcXX}
 \toprule
-Policy & Start & Geographic unit \\
+Policy & Start & Geographic scope & Activities \\
 \midrule
-Soy Moratorium & 2006 & property in the Amazon biome (IBGE 2004 map); soy only \\
-DETER (satellite alerts) & 2004 & forest areas \\
-Priority municipalities & 2008 & municipality \\
-Resolution CMN 3,545 & 2008 & municipality wholly or partly in the Amazon biome \\
+Soy Moratorium & 2006 & Amazon biome (2004 map) & soy \\
+Resolution CMN 3,545 & 2008 & municipalities wholly or partly in the Amazon biome & all (official credit) \\
+Beef agreements & 2009 & suppliers of signatory meatpackers & cattle ranching \\
+DETER and enforcement & 2004 & forest removal & all \\
+Priority municipalities & 2008 & municipality & all \\
 \bottomrule
 \end{tabularx}
-\nota{Compiled by the authors from \citet{rudorff2011}, \citet{assuncao2013}, \citet{assuncao2019} and \citet{assuncao2023}.}
+\nota{Compiled by the authors from \citet{rudorff2011}, \citet{assuncao2013}, \citet{gibbs2016}, \citet{assuncao2019} and \citet{assuncao2023}.}
 \end{table}
-
-\subsection{Two delimitations of the Amazon biome}
-
-IBGE's first biome map, from 2004, was produced at the 1:5,000,000 scale \citep{ibge2004}. In 2019, the institute released a new delimitation, compatible with the 1:250,000 scale, based on more detailed vegetation surveys \citep{ibge2019}. The revision substantially shifted the Amazon--Cerrado border in Mato Grosso, Pará, Tocantins and Maranhão (Figure~\ref{fig:mapa}). Under the definition used in this paper, by which a municipality belongs to the border when at least 5\% of its area lies in each biome, there are \ndivA{} border municipalities under the 2004 map and \ndivB{} under the 2019 map, \nambos{} of which appear in both. In only \nestaveis{} of them does the Amazon share change by less than 5 percentage points between the maps.
-
-\begin{figure}[H]\centering
-\includegraphics[width=.85\linewidth]{figs_en/fig1_mapa_divisas.pdf}
-\caption{The Amazon--Cerrado border under IBGE's 2004 and 2019 biome maps}\label{fig:mapa}
-\nota{Border municipalities under either map (at least 5\% of the area in each biome). Colors show the difference between the Amazon share under the 2019 map and under the 2004 map, in percentage points of the municipality's area in the two biomes. Source: prepared by the authors from IBGE maps and the 2010 municipal boundaries, obtained with the geobr package \citep{geobr}.}
-\end{figure}
 
 \section{Data}\label{sec:dados}
 
-\paragraph{Deforestation and land use (MapBiomas).} We use annual statistics from MapBiomas Collection 11 \citep{souza2020,mapbiomas2025} by municipality and biome: deforestation of primary and secondary vegetation, and the area under soy, pasture and natural vegetation. MapBiomas splits each municipality into portions using the 2019 biome delimitation. The border panel has 92 municipalities, each with an Amazon portion and a Cerrado portion.
+\paragraph{Native-vegetation points.} The main source is the point sample of \citet{heilmayr2020}, available on Harvard Dataverse. Each point reports the year it was deforested (MapBiomas Collection 2, 2001--2016), the municipality, the biome and agricultural suitability according to \citet{soaresfilho2014}. The sample's biome classification follows the 2004 map: in Juína (Mato Grosso), for example, 49\% of the points lie in the Amazon biome, and 50\% of the municipality's area lies in the biome under that map. We keep the points under native vegetation in 2000 located in the \ndiv{} boundary municipalities, a total of \npontos{} points.
 
-\paragraph{Point sample (2004 map).} MapBiomas annual rasters can only be obtained through Google Earth Engine. To observe deforestation under the legal delimitation, we use the point sample of \citet{heilmayr2020}, available on Harvard Dataverse. Each point reports the year of deforestation (MapBiomas Collection 2, 2001--2016), the municipality, the biome and agricultural suitability according to \citet{soaresfilho2014}. We keep the 1.17 million points with native vegetation in 2000. The biome field in this sample follows the 2004 map. In Juína (Mato Grosso), for example, 49\% of the points lie in the Amazon biome, compared with 50\% of the area under the 2004 map and 84\% under the 2019 map; in Conceição do Araguaia (Pará), the figures are 98\%, 98\% and 61\%.
+\paragraph{Boundary.} A municipality belongs to the boundary when at least 5\% of its area lies in each biome under the 2004 map. Each municipality's biome shares were computed by intersecting the biome map with the 2010 municipal boundaries, both obtained with the geobr package \citep{geobr}, in an equal-area projection.
 
-\paragraph{Biome delimitation.} We compute each municipality's share in the Amazon and Cerrado biomes under both IBGE maps, by intersecting polygons in an equal-area projection (SIRGAS 2000 / Brazil Polyconic). Polygons were obtained with the geobr package \citep{geobr}. The Amazon share is measured over the combined area in the two biomes, which removes differences in the treatment of water bodies between the maps.
+\paragraph{Dominant activity and land use.} Pasture, soy and agricultural areas by municipality come from MapBiomas Collection 11 \citep{souza2020,mapbiomas2025}. We classify a municipality as cattle ranching when pasture covered more than half of its agricultural area in 2003--2005, before the moratorium. MapBiomas also provides annual municipal primary deforestation from 1995 to 2020, used in the complementary design.
 
-\paragraph{Agricultural production.} Soy area and production come from IBGE's Municipal Agricultural Survey (PAM), 1995--2024.
-
-Table~\ref{tab:descritivas} documents the decoupling of soy and deforestation that motivates the literature. In municipalities that grew soy before the moratorium, soy area in the Amazon tripled between 2001--2005 and 2009--2013, while primary deforestation fell by 82\%. In the Cerrado, soy grew by 24\% and deforestation fell by 39\%.
+Table~\ref{tab:descritivas} compares the two groups. Cattle-ranching municipalities have on average \pasp\% of their agricultural area under pasture and \sojp\% under soy; in cropland municipalities, the shares are \pasa\% and \soja\%. Figure~\ref{fig:mapa} shows that cropland municipalities are concentrated in north-central Mato Grosso. In cattle-ranching municipalities, both portions deforested at nearly identical rates before 2006. Afterwards, rates fall in every portion, but the legal Amazon portion of these municipalities deforests less than the Cerrado portion, especially from 2009 onward (Figure~\ref{fig:taxas}).
 
 \begin{table}[H]\centering\small
-\caption{Soy and deforestation before and after the moratorium: soy-producing municipalities}\label{tab:descritivas}
-\begin{tabular}{lcccccc}
+\caption{Legal boundary municipalities by dominant activity}\label{tab:descritivas}
+\begin{tabular}{lcc}
 \toprule
- & \multicolumn{3}{c}{Amazon (35 municipalities)} & \multicolumn{3}{c}{Cerrado (292 municipalities)} \\
-\cmidrule(lr){2-4}\cmidrule(lr){5-7}
-Annual mean & 2001--05 & 2009--13 & Change & 2001--05 & 2009--13 & Change \\
+ & Cattle ranching & Cropland \\
 \midrule
-\tabinput tabs_en/tab1_descritivas.tex
+\tabinput tabs_en/tab2_descritivas.tex
 \bottomrule
 \end{tabular}
-\nota{Municipalities with at least 95\% of their area in one biome (2019 map) and an average of at least 1,000 ha of soy in 2001--2005. Sources: IBGE/PAM and MapBiomas Collection 11.}
+\nota{Municipalities with at least 5\% of their area in each biome under IBGE's 2004 map. Cattle ranching: pasture above 50\% of agricultural area in 2003--2005 (MapBiomas Collection 11). Rates: points deforested in the year as a percentage of points still under native vegetation at the start of the year, sample of \citet{heilmayr2020}.}
 \end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=.8\linewidth]{figs_en/fig1_mapa.pdf}
+\caption{Municipalities on the legal Amazon--Cerrado boundary}\label{fig:mapa}
+\nota{Municipalities with at least 5\% of their area in each biome under IBGE's 2004 map, colored by the share of pasture in agricultural area in 2003--2005. Source: prepared by the authors from IBGE's biome map, the 2010 municipal boundaries (geobr package) and MapBiomas.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=.95\linewidth]{figs_en/fig2_taxas.pdf}
+\caption{Annual deforestation rate by municipal portion}\label{fig:taxas}
+\nota{Points deforested in the year as a percentage of points still under native vegetation. Sample of \citet{heilmayr2020} in legal boundary municipalities.}
+\end{figure}
 
 \section{Empirical strategy}\label{sec:estrategia}
 
-\subsection{Border design}
+\subsection{Legal boundary design}
 
-The main design in the literature compares the Amazon and Cerrado portions of the same municipality. Let $D_{mbt}$ denote deforestation in portion $b \in \{\text{Amazon}, \text{Cerrado}\}$ of municipality $m$ in year $t$. We estimate, by Poisson pseudo-maximum likelihood \citep{santossilva2006,correia2020},
+Let $y_{mbt}$ denote the number of points deforested in year $t$ in portion $b \in \{\text{Amazon}, \text{Cerrado}\}$ of municipality $m$, and $R_{mb,t-1}$ the number of points still under native vegetation at the start of the year. We estimate, by Poisson pseudo-maximum likelihood \citep{santossilva2006,correia2020},
 \begin{equation}\label{eq:divisa}
-E[D_{mbt}] = \exp\left(\beta \, \text{Amz}_b \times \text{Post}_t + \alpha_{mb} + \gamma_{mt}\right),
+E[y_{mbt}] = R_{mb,t-1} \exp\left(\beta \, \text{Amz}_b \times \text{Post}_t + \alpha_{mb} + \gamma_{mt}\right),
 \end{equation}
-where $\text{Post}_t$ indicates years from 2006 onward, $\alpha_{mb}$ are portion fixed effects and $\gamma_{mt}$ are municipality-by-year fixed effects. The latter absorb any shock common to both portions of the municipality, such as the priority list, the credit restriction, prices and local government actions. The coefficient $\beta$ measures the proportional change in deforestation in the Amazon portion relative to the Cerrado portion after 2006.
+where $\text{Amz}_b$ indicates the legal Amazon portion, $\alpha_{mb}$ are municipality-portion fixed effects and $\gamma_{mt}$ are municipality-by-year fixed effects. The coefficient $\beta$ measures the proportional change in the deforestation rate in the Amazon portion relative to the Cerrado portion of the same municipality. Municipality-by-year fixed effects absorb everything that affects both portions equally: prices, weather, local government actions, the priority list and the municipal application of the credit restriction.
 
-Interpreting $\beta$ as the effect of the moratorium requires that no other policy or trend affect the Amazon portion differently from the Cerrado portion. This assumption fails if the decline is larger in forest for reasons unrelated to the moratorium, because the Amazon portion has more forest. We estimate~\eqref{eq:divisa} with portions defined by the 2019 map (MapBiomas, in hectares) and by the 2004 map (points). With the points, the outcome is the number of points deforested in the year and the exposure is the number of points still under native vegetation at the start of the year, so that $\beta$ measures the change in the deforestation rate.
-
-\subsection{Legal versus ecological boundary}
-
-To separate the rule from the landscape, we estimate at the municipality level
-\begin{equation}\label{eq:horse}
-E[D_{mt}] = \exp\left(\theta_L \, s^{2004}_m \times \text{Post}_t + \theta_E \, s^{2019}_m \times \text{Post}_t + \alpha_m + \delta_{u(m)t}\right),
-\end{equation}
-where $s^{2004}_m$ and $s^{2019}_m$ are the municipality's Amazon shares under the 2004 and 2019 maps, $\alpha_m$ are municipality fixed effects and $\delta_{u(m)t}$ are state-by-year fixed effects. The sample includes the \nmunB{} municipalities that belong to the border under either map. If the moratorium (or any policy defined by the legal boundary) explains the decline, $\theta_L < 0$ and $\theta_E = 0$. If the decline reflects vegetation type, $\theta_E < 0$ and $\theta_L = 0$. Identification comes from municipalities where the two delimitations differ.
+We report two definitions of the post period. The first starts in 2006, the year of the moratorium. The second starts in 2009, the first full year after the credit restriction and the year of the beef agreements. To test whether the decline depends on activity, we estimate~\eqref{eq:divisa} separately for cattle-ranching and cropland municipalities and with the interaction $\text{Amz}_b \times \text{Post}_t \times \text{Cattle}_m$, where $\text{Cattle}_m$ indicates a cattle-ranching municipality. The event study replaces $\text{Post}_t$ with year indicators, with 2005 as reference.
 
 \subsection{Soy suitability}
 
-An effect of the moratorium should be larger where soy is viable. We split the points in each portion into suitable land (suitability 1 or 2 in \citealp{soaresfilho2014}) and unsuitable land, and estimate the triple difference
+If the moratorium explained the decline, the decline should be larger on soy-suitable land. We split the points in each portion into suitable land (suitability 1 or 2 in \citealp{soaresfilho2014}) and unsuitable land, and estimate
 \begin{equation}\label{eq:tripla}
 E[y_{mbat}] = R_{mba,t-1} \exp\left(\lambda \, \text{Amz}_b \times \text{Suit}_a \times \text{Post}_t + \alpha_{mba} + \gamma_{mbt} + \kappa_{mat}\right),
 \end{equation}
-where $y_{mbat}$ is the number of points deforested and $R_{mba,t-1}$ the number of points still under vegetation. Municipality-by-portion-by-year fixed effects ($\gamma_{mbt}$) absorb any policy that affects all land in a portion, including DETER and the credit restriction; municipality-by-suitability-by-year fixed effects ($\kappa_{mat}$) absorb shocks to suitable land on both sides. The coefficient $\lambda$ isolates the part of the decline specific to soy-suitable land in the Amazon biome.
+where municipality-by-portion-by-year fixed effects ($\gamma_{mbt}$) absorb any policy affecting all land in a portion, and municipality-by-suitability-by-year fixed effects ($\kappa_{mat}$) absorb shocks common to suitable land on both sides. The coefficient $\lambda$ measures the part of the decline specific to soy-suitable land on the Amazon side.
+
+\subsection{Municipality-level design}
+
+As a complementary design, we use MapBiomas municipal primary deforestation from 1995 to 2020 and the extent to which each municipality is covered by the legal boundary:
+\begin{equation}\label{eq:mun}
+E[D_{mt}] = \exp\left(\theta \, s_m \times \text{Post}_t + \phi \, s_m \times \text{Post}_t \times \text{Cattle}_m + \alpha_m + \delta_{u(m)t} + \mu_{\text{Cattle}(m)t}\right),
+\end{equation}
+where $s_m$ is the municipality's legal Amazon share, $\alpha_m$ are municipality fixed effects, $\delta_{u(m)t}$ state-by-year fixed effects and $\mu_{\text{Cattle}(m)t}$ activity-group-by-year fixed effects.
 
 In all specifications, standard errors are clustered by municipality.
 
 \section{Results}\label{sec:resultados}
 
-\subsection{The border design under both delimitations}
+\subsection{The decline at the legal boundary and the role of cattle ranching}
 
-Table~\ref{tab:divisa} reports the border design. With MapBiomas and portions defined by the 2019 map (column 1), primary deforestation in the Amazon portion falls by \efprinc\% relative to the Cerrado portion after 2006. The event study shows no differences before 2006, and the decline becomes significant from 2009 (Figure~\ref{fig:evento}). This is the kind of evidence that supports attributing the decline to the moratorium.
-
-The magnitude changes when portions follow the legal delimitation. With the points and the 2004 map (columns 4 to 6), the decline is \efpontos\% over the full period, \efpontossem\% without 2001, and \efpontosest\% in municipalities where the border barely moved. Figure~\ref{fig:evento} compares the two event studies: with the 2004 delimitation, post-2006 coefficients lie between zero and $-0.6$, without the sharp decline observed under the 2019 delimitation.
-
-\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
-\caption{Border design: deforestation in the Amazon portion relative to the Cerrado portion}\label{tab:divisa}
-\begin{tabular}{lcccccc}
-\toprule
- & (1) & (2) & (3) & (4) & (5) & (6) \\
-\midrule
-\tabinput tabs_en/tab2_divisa.tex
-\bottomrule
-\end{tabular}
-\nota{Poisson with municipality-portion and municipality-by-year fixed effects. Columns 1 to 3: primary deforestation in hectares (MapBiomas Collection 11), portions by the 2019 delimitation. Columns 4 to 6: points deforested per year with exposure equal to points still under native vegetation (sample of \citealp{heilmayr2020}, MapBiomas Collection 2), portions by the 2004 delimitation. Stable municipalities: Amazon share changes by less than 5 p.p. between the maps. Standard errors clustered by municipality in parentheses. $^{*}$ $p<0.10$; $^{**}$ $p<0.05$; $^{***}$ $p<0.01$.}
-\end{table}
-
-\begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figs_en/fig3_evento_divisa.pdf}
-\caption{Event study of the border design under the 2019 and 2004 delimitations}\label{fig:evento}
-\nota{Coefficients on $\text{Amz}_b \times \mathbf{1}[t=k]$ in equation~\eqref{eq:divisa}, with 2005 as reference, and 95\% confidence intervals. Blue: MapBiomas Collection 11 (hectares) with portions by the 2019 delimitation; orange: point sample (rate) with portions by the 2004 delimitation.}
-\end{figure}
-
-The difference between columns is not due to the map alone. In stable municipalities, where the two maps nearly coincide, MapBiomas Collection 11 shows a decline of \efmbest\% (column 3) and the points a decline of \efpontosest\% (column 6). Part of the gap between designs therefore comes from the data source: different MapBiomas collections, and hectares versus a per-point rate. The test in the next subsection avoids this problem because it uses a single source of deforestation data and varies only the delimitation.
-
-\subsection{Legal versus ecological boundary}
-
-Table~\ref{tab:horse} estimates equation~\eqref{eq:horse} with total municipal deforestation from MapBiomas. Separately, the Amazon shares under both maps are associated with declines in deforestation after 2006, as expected, since the two measures are correlated. When they enter together (column 3), the coefficient on the 2019 share is \bjuntoE{} ($p=\pjuntoE$), while the coefficient on the 2004 share turns positive and insignificant (\bjuntoL, $p=\pjuntoL$). Holding the forest share constant, the part of the municipality under the moratorium's rule does not reduce deforestation.
+Table~\ref{tab:divisa} reports the legal boundary design. In the full sample (column 1), the deforestation rate in the legal Amazon portion falls by \efA\% relative to the Cerrado portion from 2006 and by 19\% from 2009. The decline comes from cattle-ranching municipalities (column 2), where it is \efApec\% from 2006 and \efApecnove\% from 2009 ($p=\pApecnove$). In cropland municipalities (column 3), the coefficient is close to zero under both definitions. The interaction with the cattle-ranching indicator (column 4) is negative in both panels and significant from 2009 (\bintnove, $p=\pintnove$). With the post period starting in 2006, the difference between groups has the same sign but is not statistically significant ($p=\pint$), partly reflecting the small number of cropland municipalities.
 
 \begin{table}[H]\centering\small
-\caption{Legal boundary (2004 map) and ecological boundary (2019 map)}\label{tab:horse}
-\begin{tabular}{lccc}
+\caption{Legal boundary design: deforestation in the legal Amazon portion relative to the Cerrado portion}\label{tab:divisa}
+\begin{tabular}{lcccc}
 \toprule
- & (1) & (2) & (3) \\
+ & (1) & (2) & (3) & (4) \\
+ & All & Cattle ranching & Cropland & Interaction \\
 \midrule
-\tabinput tabs_en/tab3_legal_ecologica.tex
+\tabinput tabs_en/tab3_divisa.tex
 \bottomrule
 \end{tabular}
-\nota{Poisson of municipal primary deforestation (MapBiomas Collection 11), 1995--2020, with municipality and state-by-year fixed effects. Sample: border municipalities under either map. Amazon share measured over the municipality's area in the Amazon and Cerrado biomes. Standard errors clustered by municipality in parentheses. $^{*}$ $p<0.10$; $^{**}$ $p<0.05$; $^{***}$ $p<0.01$.}
+\nota{Poisson of the number of points deforested by municipal portion and year, with exposure equal to points still under native vegetation, municipality-portion and municipality-by-year fixed effects. Sample of \citet{heilmayr2020}, 2001--2016; portions by IBGE's 2004 biome map. Standard errors clustered by municipality in parentheses. $^{*}$ $p<0.10$; $^{**}$ $p<0.05$; $^{***}$ $p<0.01$.}
 \end{table}
 
-Figure~\ref{fig:horse} presents the dynamic version of column 3. Before 2006, the coefficients on both shares are close to zero. After 2009, the coefficients on the 2019 share become negative, around $-1.5$ to $-2$, while those on the 2004 share remain close to zero or positive. This is the pattern expected if the decline follows vegetation rather than the legal boundary.
+Figure~\ref{fig:evento} presents the event study by group. In cattle-ranching municipalities, the 2002--2004 coefficients are close to zero, those for 2006--2008 remain small, and the decline deepens from 2009, reaching about $-0.6$ between 2011 and 2015. The 2001 coefficient is negative, which explains why the estimate rises when that year is excluded (from \efApec\% to \efApecsem\%). In cropland municipalities, the coefficients are imprecise and show no clear pattern after 2006. The timing of the decline in cattle-ranching municipalities matches the credit restriction, mandatory from July 2008, and the beef agreements of 2009 more closely than the 2006 moratorium.
 
 \begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figs_en/fig4_evento_legal_ecologica.pdf}
-\caption{Event study: Amazon shares under the 2004 and 2019 maps}\label{fig:horse}
-\nota{Coefficients on $s^{2004}_m \times \mathbf{1}[t=k]$ and $s^{2019}_m \times \mathbf{1}[t=k]$, estimated jointly, with 2005 as reference and 95\% confidence intervals. Poisson of municipal primary deforestation with municipality and state-by-year fixed effects; \nmunB{} municipalities.}
+\includegraphics[width=.9\linewidth]{figs_en/fig3_evento.pdf}
+\caption{Event study of the legal boundary design, by dominant activity}\label{fig:evento}
+\nota{Coefficients on $\text{Amz}_b \times \mathbf{1}[t=k]$ in equation~\eqref{eq:divisa}, estimated separately for each group, with 2005 as reference, and 95\% confidence intervals.}
 \end{figure}
 
-\section{Mechanisms}\label{sec:mecanismos}
+\subsection{The decline is not specific to soy}
 
-\subsection{Is the decline specific to soy?}
-
-Table~\ref{tab:aptidao} reports the triple difference in equation~\eqref{eq:tripla}. Along the border, the Amazon portion does not reduce deforestation on soy-unsuitable land relative to the Cerrado portion, and the decline on suitable land is small and insignificant. The triple difference points to an additional decline of \triplaef\% on suitable land in the Amazon portion, without statistical significance ($p=\triplap$). Alternative specifications point the same way, and none is significant at 10\%. The event study also shows positive coefficients in 2002 and 2003 (joint test of pre-2005 coefficients: $p=\prep$), which rules out a causal reading even of the point estimate (Figure~\ref{fig:aptidao}).
+Table~\ref{tab:aptidao} reports the triple difference in equation~\eqref{eq:tripla}. On soy-unsuitable land, the legal Amazon portion does not reduce deforestation relative to the Cerrado portion; on suitable land, the decline is small and significant only at 10\%. The triple difference points to an additional decline on suitable land in the Amazon portion (\btripla), without statistical significance ($p=\ptripla$). The two results in this section, no effect in cropland municipalities and no specific effect on suitable land, argue against the moratorium as the main channel of the decline.
 
 \begin{table}[H]\centering\footnotesize
-\caption{Soy suitability and deforestation: point sample}\label{tab:aptidao}\setlength{\tabcolsep}{4pt}
+\caption{Soy suitability and deforestation at the legal boundary}\label{tab:aptidao}\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lccccc}
 \toprule
  & Coef. & SE & $p$ & Municipalities & Obs. \\
@@ -217,59 +193,41 @@ Table~\ref{tab:aptidao} reports the triple difference in equation~\eqref{eq:trip
 \tabinput tabs_en/tab4_aptidao.tex
 \bottomrule
 \end{tabular}
-\nota{Poisson of the number of points deforested per cell (municipality $\times$ portion $\times$ suitability $\times$ year), with exposure equal to points still under native vegetation. First two rows: cell and municipality-by-year fixed effects, within each suitability class. Triple differences: cell, municipality $\times$ portion $\times$ year and municipality $\times$ suitability $\times$ year fixed effects; in the last row, cell, municipality-by-year and suitability $\times$ state $\times$ year fixed effects. Suitability from \citet{soaresfilho2014}; portions by the 2004 delimitation. Standard errors clustered by municipality.}
+\nota{Poisson of the number of points deforested per cell (municipality $\times$ portion $\times$ suitability $\times$ year), with exposure equal to points still under native vegetation. First two rows: cell and municipality-by-year fixed effects, within each suitability class. Triple: cell, municipality $\times$ portion $\times$ year and municipality $\times$ suitability $\times$ year fixed effects. Post from 2006. Suitability from \citet{soaresfilho2014}. Standard errors clustered by municipality.}
 \end{table}
 
-Table~\ref{tab:taxas} shows why. The annual deforestation rate fell by 56\% to 68\% in every combination of biome and suitability, including soy-unsuitable land and the Cerrado, which the moratorium does not cover. The decline was widespread, not concentrated where the moratorium should have bitten.
+\subsection{Municipality-level evidence}
 
-\begin{table}[H]\centering\small
-\caption{Annual deforestation rate in border municipalities, by portion and suitability}\label{tab:taxas}
-\begin{tabular}{llccc}
+Table~\ref{tab:municipio} estimates equation~\eqref{eq:mun}. Among cattle-ranching municipalities (column 2), a larger legal Amazon share is associated with a decline in deforestation after 2006 (\bBpec); among cropland municipalities (column 3), the association is positive and insignificant. The interaction (column 4) is negative and significant (\bBint, $p=\pBint$). This design, however, has a pre-trend: in the event study, the difference between groups was already narrowing before 2005 (joint test, $p<0.001$). When the period starts in 2001 (column 5), the interaction falls to \bBintdois{} ($p=\pBintdois$). We therefore treat the municipal design as complementary evidence, consistent in direction but less clean than the legal boundary design.
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Legal Amazon share and municipal deforestation}\label{tab:municipio}
+\begin{tabular}{lccccc}
 \toprule
-Portion (2004 map) & Soy suitability & 2001--2005 & 2006--2016 & Change \\
+ & (1) & (2) & (3) & (4) & (5) \\
+ & All & Cattle ranching & Cropland & Interaction & Interaction \\
 \midrule
-\tabinput tabs_en/tab4b_taxas.tex
+\tabinput tabs_en/tab5_municipio.tex
 \bottomrule
 \end{tabular}
-\nota{Points deforested in the year as a percentage of points still under native vegetation at the start of the year. Source: sample of \citet{heilmayr2020}.}
+\nota{Poisson of municipal primary deforestation (MapBiomas Collection 11) with municipality and state-by-year fixed effects; columns 4 and 5 add activity-group-by-year fixed effects. Legal Amazon share under IBGE's 2004 map; Post from 2006. Standard errors clustered by municipality in parentheses. $^{*}$ $p<0.10$; $^{**}$ $p<0.05$; $^{***}$ $p<0.01$.}
 \end{table}
 
-\begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figs_en/fig5_evento_aptidao.pdf}
-\caption{Event study of the triple difference by soy suitability}\label{fig:aptidao}
-\nota{Coefficients on $\text{Amz}_b \times \text{Suit}_a \times \mathbf{1}[t=k]$ in equation~\eqref{eq:tripla}, with 2005 as reference, and 95\% confidence intervals.}
-\end{figure}
-
-\subsection{Dominant activity and land use}
-
-If the decline reflected the moratorium, it should be larger in municipalities where soy matters. Panel A of Table~\ref{tab:pecuaria} shows the opposite. Classifying border municipalities by their dominant activity in 2003--2005, the Amazon portion of the \npec{} cattle-ranching municipalities reduces deforestation by \efpec\%, while in the \nagr{} cropland municipalities the decline is \efagr\% and insignificant; the difference between groups is significant. The pattern matches the finding of \citet{assuncao2020} for the credit restriction, whose effect was concentrated in cattle-ranching municipalities, and the expectation that forest-focused enforcement mainly affects the clearing of land for pasture.
-
-Panel B shows land-use dynamics in the Amazon portion. Soy area grows, pasture shrinks and natural vegetation is nearly stable, indicating that soy expanded onto already cleared pasture. This decoupling is consistent with the moratorium, but also with any policy that raises the cost of clearing new land. Because the soy and pasture series were already diverging before 2006, these coefficients describe the mechanism and have no causal interpretation.
-
-\begin{table}[H]\centering\small
-\caption{Heterogeneity by activity and land use in the Amazon portion}\label{tab:pecuaria}
-\begin{tabular}{lcccc}
-\toprule
- & Municipalities & Coef. & SE & Effect \\
-\midrule
-\multicolumn{5}{l}{\textit{Panel A. Primary deforestation: Amazon portion $\times$ Post-2006}} \\
-\tabinput tabs_en/tab5_pecuaria_mecanismo.tex
-\bottomrule
-\end{tabular}
-\nota{Border design (equation~\ref{eq:divisa}) with MapBiomas Collection 11 and portions by the 2019 delimitation. Panel A: 1995--2020; a municipality is classified as cattle ranching when pasture covers more than 50\% of its agricultural area in 2003--2005. Panel B: 1998--2020. Standard errors clustered by municipality. $^{*}$ $p<0.10$; $^{**}$ $p<0.05$; $^{***}$ $p<0.01$.}
-\end{table}
+In the same design, pasture area grows less after 2006 in cattle-ranching municipalities with a larger legal Amazon share (\bpast, $p=\ppast$), consistent with slower pasture expansion on the Amazon side.
 
 \section{Discussion and limitations}\label{sec:discussao}
 
-The results point in the same direction: the decline in deforestation along the border follows the ecological boundary, affects both soy-suitable and unsuitable land, and is concentrated in cattle-ranching municipalities. This combination is hard to reconcile with the moratorium as the main mechanism and consistent with policies that targeted forest clearing in general, such as DETER-guided enforcement \citep{assuncao2023}. This does not mean the moratorium had no effect. Under the legal delimitation, the relative decline in the Amazon portion is \efpontos--\efpontosest\%, a magnitude that serves as a plausible upper bound for the moratorium's effect along the border.
+The results show that the legal boundary of the Amazon biome mattered mainly for cattle ranching. Three features of the decline point this way: it is concentrated in cattle-ranching municipalities and absent in cropland municipalities, it is not larger on soy-suitable land, and it deepens from 2009 rather than 2006.
 
-The study has limitations. First, MapBiomas rasters were not used; with them, deforestation could be split into the four combinations of the two delimitations, directly comparing land that is legally Cerrado but ecologically Amazon with land that is Amazon under both. This is the cleanest test and the main planned extension. Second, primary deforestation in the Cerrado includes savanna and grassland formations, which are harder to classify; measurement error that varies over time differently between forest and savanna could reproduce part of the pattern. Third, the samples range from 28 to 102 municipalities, which calls for wild cluster bootstrap inference. Fourth, the shares under the two maps are correlated, and identification in Table~\ref{tab:horse} relies on the subset of municipalities where the border moved.
+Because municipality-by-year fixed effects absorb what is common to both portions of a municipality, the explanation must involve rules, or their enforcement, that vary with a property's location. One hypothesis is the combination of conditionality with stricter environmental rules in the Amazon portion. Resolution 3,545 and the beef agreements require producers to prove environmental compliance to obtain credit or sell cattle \citep{assuncao2020,gibbs2016}. Under the Forest Code, the legal reserve required on forested properties in the Legal Amazon is 80\% of the area, compared with 35\% on properties with cerrado vegetation. The same compliance requirement is thus harder to meet for those clearing land on the Amazon side, and the cost of clearing rises most precisely where cattle ranching is the activity expanding into native vegetation. DETER-guided enforcement, focused on forest removal \citep{assuncao2023}, may reinforce this effect. Our data do not allow us to separate these channels.
+
+The study has limitations. First, there are only \nagr{} cropland municipalities on the boundary, which reduces the precision of the comparison between groups; the difference is significant from 2009 but not with the post period starting in 2006. Second, defining the post period from 2009 is motivated by the timing of the credit and beef policies, but results with the post period from 2006 are also reported. Third, the point sample ends in 2016 and uses an old MapBiomas collection; rasters from recent collections, which would allow deforestation to be split by the 2004 boundary through 2024, can only be obtained through Google Earth Engine. Fourth, the legal Amazon portion also differs from the Cerrado portion in vegetation, making it hard to distinguish the effect of the rules from that of policies acting on forest wherever it lies. Fifth, the samples range from 11 to 86 municipalities, which calls for wild cluster bootstrap inference.
 
 \section{Conclusion}\label{sec:conclusao}
 
-This paper shows that comparing the two sides of the Amazon--Cerrado border, as used to evaluate the Soy Moratorium, conflates the policy's legal boundary with the ecological boundary between forest and savanna. IBGE's 2019 revision of the biome map makes it possible to separate the two. The results indicate that the decline in deforestation follows the ecological boundary, is not specific to soy-suitable land and is concentrated in cattle-ranching municipalities. Most of the decline attributed to the moratorium by biome-based designs appears to reflect a fall in forest clearing common to other policies of the period.
+This paper examined deforestation on both sides of the legal Amazon--Cerrado boundary, the boundary used by the Soy Moratorium and the rural credit restriction. The legal Amazon portion of boundary municipalities came to deforest less than the Cerrado portion, but only where cattle ranching dominates, with no specific effect on soy-suitable land and with a decline that deepens from 2009. The pattern indicates that the legal boundary mattered mainly for cattle ranching, not for soy.
 
-For environmental policy, the implication is twofold. Supply-chain commitments may have smaller effects than comparisons between biomes suggest, and their evaluation should consider what else changes at the boundary chosen to enforce them. For applied research, the exercise illustrates a general caveat about boundary designs: when an administrative line follows a natural discontinuity, revisions of the line, such as that of the biome map, offer a way to separate the effect of the rule from the effect of the landscape.
+For environmental policy, the implication is that instruments conditioning access to credit and markets on a property's environmental compliance can have important effects on cattle ranching, the activity responsible for most land clearing in the region. The evaluation of commitments targeting a single supply chain, such as the moratorium, should consider the other rules in force at the same boundary and the activities they reach.
 
 \bibliographystyle{plainnat}
 \bibliography{referencias}

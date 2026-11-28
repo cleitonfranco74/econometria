@@ -21,7 +21,7 @@
 \input{tabs/numeros}
 \makeatletter\let\tabinput\@@input\makeatother
 
-\title{\textbf{Floresta ou política? A queda do desmatamento na divisa entre Amazônia e Cerrado e a Moratória da Soja}}
+\title{\textbf{Onde a fronteira da moratória importou? Desmatamento, pecuária e soja na divisa legal entre Amazônia e Cerrado}}
 \author{Cleiton Franco\thanks{Universidade do Estado de Mato Grosso (UNEMAT), Inovapro. Autor correspondente.}
 \and Wylmor Dalfovo\thanks{Universidade do Estado de Mato Grosso (UNEMAT), Inovapro.}
 \and Lindomar Pegorini\thanks{Universidade do Estado de Mato Grosso (UNEMAT), Inovapro.}}
@@ -32,10 +32,10 @@
 \thispagestyle{empty}
 
 \begin{abstract}
-\noindent A Moratória da Soja proíbe a compra de soja plantada em áreas desmatadas do bioma Amazônia, delimitado pelo mapa de biomas do IBGE de 2004. Estudos que comparam os dois lados da divisa entre Amazônia e Cerrado atribuem à moratória a forte queda do desmatamento observada no lado amazônico depois de 2006. Este artigo mostra que essa comparação confunde a fronteira legal da política com a fronteira ecológica entre floresta e savana. Exploramos a revisão do mapa de biomas feita pelo IBGE em 2019, que deslocou a divisa em média \deltamedio{} pontos percentuais da área dos municípios limítrofes, para separar as duas fronteiras. Com o MapBiomas e a delimitação de 2019, a parte amazônica dos municípios da divisa reduz o desmatamento em \efprinc\% em relação à parte de cerrado. Com a delimitação legal de 2004, a redução cai para \efpontos\% a \efpontosest\%. No nível do município, a queda acompanha a participação na Amazônia pelo mapa de 2019 e não pelo de 2004. A redução também não é maior em terra apta à soja e concentra-se em municípios pecuaristas. Os resultados indicam que a maior parte da queda atribuída à moratória reflete uma retração do desmatamento florestal comum a outras políticas, e que o efeito próprio da moratória é bem menor do que sugerem os desenhos baseados no bioma.
+\noindent A Moratória da Soja e as regras de crédito rural de 2008 usam o bioma Amazônia, delimitado pelo mapa do IBGE de 2004, como fronteira legal. Este artigo examina o que aconteceu com o desmatamento dos dois lados dessa fronteira nos \ndiv{} municípios que a atravessam, com uma amostra de \npontos{} pontos de vegetação nativa acompanhados de 2001 a 2016. Comparando a parte legalmente amazônica e a parte de cerrado do mesmo município, o desmatamento na parte amazônica cai \efA\% depois de 2006 e \efAsem\% quando se exclui o ano de 2001. A queda concentra-se nos municípios em que a pecuária predomina: a partir de 2009, ela é de \efApecnove\% nos municípios pecuaristas e nula nos agrícolas, onde a soja ocupa \soja\% da área agropecuária. A queda também não é maior em terra apta à soja. No nível do município, a participação legalmente amazônica reduz o desmatamento apenas onde predomina a pecuária. Os resultados indicam que a fronteira legal importou sobretudo para a expansão da pecuária, e não para a soja, o que sugere que as regras que condicionam o crédito e as compras de gado à regularidade ambiental tiveram papel maior que a própria moratória.
 
 \vspace{0.6em}
-\noindent\textbf{Palavras-chave}: Moratória da Soja; desmatamento; Amazônia; Cerrado; fronteiras geográficas; diferenças em diferenças.
+\noindent\textbf{Palavras-chave}: Moratória da Soja; desmatamento; pecuária; Amazônia; Cerrado; diferenças em diferenças.
 
 \noindent\textbf{Classificação JEL}: Q23; Q56; Q15; Q18; C23.
 \end{abstract}
@@ -45,231 +45,189 @@
 
 \section{Introdução}
 
-O desmatamento na Amazônia brasileira caiu mais de 70\% entre 2004 e 2012, e a Moratória da Soja, firmada em 2006 por empresas compradoras de grãos, aparece com frequência entre as causas dessa queda \citep{nepstad2014,gibbs2015}. A moratória proíbe os signatários de comprar soja cultivada em áreas do bioma Amazônia desmatadas depois da data de corte, e seu limite geográfico é o bioma definido pelo mapa do IBGE de 2004 \citep{ibge2004}. Como o Cerrado não é coberto, a divisa entre os dois biomas oferece uma comparação natural: terras próximas, com clima e mercados semelhantes, das quais apenas uma parte está sujeita à regra. \citet{heilmayr2020} exploram essa comparação e estimam que a moratória reduziu substancialmente o desmatamento na Amazônia.
+O desmatamento na Amazônia brasileira caiu mais de 70\% entre 2004 e 2012. Entre as políticas associadas a essa queda estão a Moratória da Soja, firmada em 2006 por empresas compradoras de grãos, a restrição do crédito rural no bioma Amazônia, em 2008, os acordos de desmatamento zero na cadeia da carne, a partir de 2009, e a fiscalização orientada por satélite \citep{nepstad2014,gibbs2015,assuncao2015}. A moratória e a restrição de crédito compartilham um traço institucional: sua área de aplicação é o bioma Amazônia delimitado pelo mapa do IBGE de 2004 \citep{ibge2004}. Como o Cerrado vizinho não é coberto, a divisa entre os dois biomas é uma fronteira legal que separa terras próximas, com clima e mercados semelhantes.
 
-A comparação entre biomas, contudo, mistura dois contrastes. A divisa separa uma regra legal, mas separa também dois tipos de paisagem. Do lado amazônico predomina a floresta; do lado do Cerrado, a savana. Floresta e savana diferem em muito mais do que a moratória. O sistema de alertas por satélite DETER, que orientou a fiscalização ambiental a partir de 2004, detecta a supressão de cobertura florestal \citep{assuncao2023}; a lista de municípios prioritários, os embargos e a pressão sobre o desmatamento florestal também se intensificaram no período \citep{assuncao2015,assuncao2019}. Uma queda maior do desmatamento do lado amazônico pode refletir qualquer política ou tendência que atinja a floresta mais que a savana, e não necessariamente a regra da moratória.
+Essa fronteira tem sido usada para avaliar a moratória. \citet{heilmayr2020} comparam o desmatamento dos dois lados e concluem que a moratória o reduziu de forma substancial. A comparação, contudo, não informa por si só qual atividade respondeu. A moratória atinge apenas a soja; as demais regras atingem também a pecuária, principal vetor de abertura de áreas na Amazônia \citep{gibbs2016,alixgarcia2017,assuncao2020}. Se a queda do desmatamento na fronteira legal resultasse da moratória, deveria concentrar-se onde a soja é relevante e na terra apta ao seu cultivo.
 
-Este artigo propõe uma forma de separar os dois contrastes. Em 2019, o IBGE publicou um novo mapa de biomas, na escala de 1:250.000, que redesenhou a divisa entre Amazônia e Cerrado para acompanhar melhor a vegetação \citep{ibge2019}. A moratória e a restrição de crédito rural da Resolução CMN nº 3.545/2008 continuaram a usar a delimitação de 2004. Nos municípios da divisa, a participação amazônica muda em média \deltamedio{} pontos percentuais entre os dois mapas, e há municípios em que terra legalmente do Cerrado é floresta amazônica pelo mapa novo, e o contrário (Figura~\ref{fig:mapa}). Se a moratória explica a queda, ela deve seguir a fronteira legal de 2004. Se a queda reflete o tipo de vegetação, deve seguir a fronteira ecológica de 2019, mesmo depois de controlar pela fronteira legal.
+Este artigo examina onde a fronteira legal importou. Usamos a amostra de pontos de vegetação nativa de \citet{heilmayr2020}, cuja classificação de bioma segue o mapa de 2004, e comparamos a parte legalmente amazônica e a parte de cerrado de cada um dos \ndiv{} municípios que atravessam a fronteira, antes e depois das políticas. Efeitos fixos de município por ano absorvem tudo o que é comum às duas partes do mesmo município. Em seguida, separamos os municípios pela atividade predominante antes da moratória: \npec{} pecuaristas, em que a pastagem ocupa em média \pasp\% da área agropecuária, e \nagr{} agrícolas, em que a soja ocupa \soja\%.
 
-Os resultados apontam para a segunda hipótese. Com o MapBiomas \citep{souza2020,mapbiomas2025}, que separa as partes de cada município pelo mapa de 2019, a parte amazônica dos municípios da divisa reduz o desmatamento primário em \efprinc\% depois de 2006, sem pré-tendência. Quando as partes são definidas pelo mapa legal de 2004, com a amostra de pontos de \citet{heilmayr2020}, a redução cai para \efpontos\% a \efpontosest\%. No nível do município, quando as participações amazônicas pelos dois mapas entram juntas na regressão, apenas a de 2019 prevê a queda. Dois testes adicionais reforçam essa leitura: a queda não é maior em terra apta à soja, como seria de esperar se a moratória fosse o mecanismo, e se concentra em municípios predominantemente pecuaristas.
+Os resultados são três. Primeiro, o desmatamento na parte legalmente amazônica cai em relação à parte de cerrado: \efA\% depois de 2006 e \efAsem\% sem o ano de 2001. Segundo, a queda concentra-se nos municípios pecuaristas. A partir de 2009, ela é de \efApecnove\% nesses municípios e nula nos agrícolas, e a diferença entre os grupos é significativa ($p=\pintnove$). Terceiro, a queda não é maior em terra apta à soja. Um desenho complementar, no nível do município, aponta na mesma direção: a participação legalmente amazônica reduz o desmatamento apenas onde predomina a pecuária.
 
-O artigo contribui para três literaturas. Primeiro, reavalia a magnitude do efeito da Moratória da Soja \citep{rudorff2011,gibbs2015,heilmayr2020,gollnow2022} e sugere que parte importante da queda atribuída a ela nos desenhos baseados no bioma reflete outros fatores. Segundo, dialoga com a literatura sobre as políticas de comando e controle e de crédito na Amazônia \citep{hargrave2013,assuncao2015,assuncao2019,assuncao2020,assuncao2023}, ao mostrar que a queda segue uma fronteira compatível com essas políticas. Terceiro, contribui para a literatura sobre fronteiras geográficas como estratégia de identificação \citep{keele2015,burgess2018}, ao explorar a revisão de uma fronteira administrativa para separar o efeito da regra do efeito da paisagem que a fronteira também separa.
+O artigo contribui para duas literaturas. Para a avaliação da Moratória da Soja \citep{rudorff2011,gibbs2015,heilmayr2020,gollnow2022}, mostra que a queda do desmatamento na fronteira legal não tem o padrão esperado de uma política dirigida à soja. Para a literatura sobre políticas de crédito e de cadeia produtiva na pecuária \citep{gibbs2016,alixgarcia2017,assuncao2020}, mostra que a fronteira legal importou justamente onde a pecuária predomina, o que é compatível com regras que condicionam o crédito e as compras de gado à regularidade ambiental do imóvel.
 
-A Seção~\ref{sec:contexto} descreve as políticas e a delimitação dos biomas. A Seção~\ref{sec:dados} apresenta os dados, e a Seção~\ref{sec:estrategia}, a estratégia empírica. A Seção~\ref{sec:resultados} reporta os resultados, a Seção~\ref{sec:mecanismos} examina os mecanismos, a Seção~\ref{sec:discussao} discute as limitações e a Seção~\ref{sec:conclusao} conclui.
+A Seção~\ref{sec:contexto} descreve as políticas e a fronteira legal. A Seção~\ref{sec:dados} apresenta os dados, e a Seção~\ref{sec:estrategia}, a estratégia empírica. A Seção~\ref{sec:resultados} reporta os resultados, a Seção~\ref{sec:discussao} discute mecanismos e limitações e a Seção~\ref{sec:conclusao} conclui.
 
 \section{Contexto institucional}\label{sec:contexto}
 
-\subsection{A Moratória da Soja}
+\subsection{A fronteira legal}
 
-A Moratória da Soja foi anunciada em julho de 2006 pela Associação Brasileira das Indústrias de Óleos Vegetais (Abiove) e pela Associação Nacional dos Exportadores de Cereais (Anec), após campanhas de organizações ambientalistas. Os signatários comprometeram-se a não comprar soja produzida em áreas do bioma Amazônia desmatadas depois da data de corte. O cumprimento é verificado por monitoramento por satélite de polígonos de desmatamento e de lavouras de soja no bioma \citep{rudorff2011}. Na renovação por prazo indeterminado, em 2016, a data de corte passou a ser julho de 2008, a mesma do Código Florestal \citep{heilmayr2020}. A moratória vale apenas para a soja e apenas para os compradores signatários.
+O primeiro mapa de biomas do IBGE, publicado em 2004 na escala de 1:5.000.000, tornou-se a referência para políticas que distinguem a Amazônia do Cerrado \citep{ibge2004}. A divisa entre os dois biomas atravessa Rondônia, Mato Grosso, Tocantins, Pará e Maranhão (Figura~\ref{fig:mapa}). Ela não coincide com a Amazônia Legal, região administrativa mais ampla que inclui partes do Cerrado.
+
+\subsection{Políticas definidas pela fronteira}
+
+\paragraph{Moratória da Soja.} Anunciada em julho de 2006 pela Associação Brasileira das Indústrias de Óleos Vegetais (Abiove) e pela Associação Nacional dos Exportadores de Cereais (Anec), a moratória compromete os signatários a não comprar soja cultivada em áreas do bioma Amazônia desmatadas depois da data de corte. O cumprimento é verificado por satélite \citep{rudorff2011}. Na renovação por prazo indeterminado, em 2016, a data de corte passou a ser julho de 2008 \citep{heilmayr2020}. A moratória vale apenas para a soja.
+
+\paragraph{Restrição do crédito rural.} A Resolução CMN nº 3.545, de fevereiro de 2008, condicionou o crédito rural oficial no bioma Amazônia à comprovação de regularidade ambiental, fundiária e do estabelecimento; a exigência tornou-se obrigatória em julho de 2008 e alcançou estabelecimentos de municípios total ou parcialmente localizados no bioma \citep{assuncao2013}. \citet{assuncao2020} estimam que a medida reduziu o crédito e o desmatamento, com efeito concentrado em municípios em que a pecuária é a principal atividade.
 
 \subsection{Outras políticas do período}
 
-Entre 2004 e 2008, o governo federal implementou um conjunto de políticas de controle do desmatamento no âmbito do Plano de Ação para Prevenção e Controle do Desmatamento na Amazônia Legal (PPCDAm). O sistema DETER passou a produzir alertas quase em tempo real sobre a supressão de floresta, usados para orientar as operações de fiscalização do Ibama \citep{assuncao2023}. Em 2008, o Ministério do Meio Ambiente passou a publicar uma lista de municípios prioritários, sujeitos a fiscalização mais intensa e a restrições adicionais \citep{assuncao2019}. No mesmo ano, a Resolução CMN nº 3.545 condicionou o crédito rural oficial no bioma Amazônia à comprovação de regularidade ambiental e fundiária; a exigência tornou-se obrigatória em julho de 2008 e valeu para todos os estabelecimentos de municípios total ou parcialmente localizados no bioma \citep{assuncao2013,assuncao2020}. Ao contrário da moratória, essas políticas não se limitam à soja.
-
-A Tabela~\ref{tab:politicas} resume a unidade geográfica de cada política. Esse detalhe é central para o desenho empírico. A lista de municípios prioritários e a restrição de crédito foram aplicadas por município. Nos municípios da divisa, elas atingem por igual as duas partes do território e são absorvidas por efeitos fixos de município por ano. A moratória, ao contrário, depende da localização do imóvel em relação à fronteira legal de 2004. O DETER, por sua vez, responde à supressão de floresta, cuja distribuição acompanha a vegetação, e não uma linha administrativa.
+A partir de 2009, os acordos de desmatamento zero na cadeia da carne, firmados por frigoríficos com o Ministério Público Federal e com organizações ambientalistas, passaram a exigir que os fornecedores de gado estivessem cadastrados e sem desmatamento ou embargos recentes \citep{gibbs2016,alixgarcia2017}. No mesmo período, o sistema DETER passou a orientar a fiscalização do Ibama com alertas de supressão de floresta \citep{assuncao2023}, e o Ministério do Meio Ambiente passou a publicar uma lista de municípios prioritários \citep{assuncao2019}. A Tabela~\ref{tab:politicas} resume o alcance de cada política.
 
 \begin{table}[H]\centering\small
-\caption{Unidade geográfica das políticas de controle do desmatamento}\label{tab:politicas}
-\begin{tabularx}{\linewidth}{lXX}
+\caption{Políticas de controle do desmatamento e seu alcance}\label{tab:politicas}
+\begin{tabularx}{\linewidth}{lcXX}
 \toprule
-Política & Início & Unidade geográfica \\
+Política & Início & Alcance geográfico & Atividades \\
 \midrule
-Moratória da Soja & 2006 & imóvel no bioma Amazônia (mapa IBGE 2004); só soja \\
-DETER (alertas por satélite) & 2004 & áreas de floresta \\
-Municípios prioritários & 2008 & município \\
-Resolução CMN nº 3.545 & 2008 & município total ou parcialmente no bioma Amazônia \\
+Moratória da Soja & 2006 & bioma Amazônia (mapa de 2004) & soja \\
+Resolução CMN nº 3.545 & 2008 & municípios total ou parcialmente no bioma Amazônia & todas (crédito oficial) \\
+Acordos da carne & 2009 & fornecedores de frigoríficos signatários & pecuária \\
+DETER e fiscalização & 2004 & supressão de floresta & todas \\
+Municípios prioritários & 2008 & município & todas \\
 \bottomrule
 \end{tabularx}
-\nota{Elaborado pelos autores com base em \citet{rudorff2011}, \citet{assuncao2013}, \citet{assuncao2019} e \citet{assuncao2023}.}
+\nota{Elaborado pelos autores com base em \citet{rudorff2011}, \citet{assuncao2013}, \citet{gibbs2016}, \citet{assuncao2019} e \citet{assuncao2023}.}
 \end{table}
-
-\subsection{Duas delimitações do bioma Amazônia}
-
-O primeiro mapa de biomas do IBGE, de 2004, foi elaborado na escala de 1:5.000.000 \citep{ibge2004}. Em 2019, o instituto publicou uma nova delimitação, compatível com a escala de 1:250.000, que incorporou levantamentos de vegetação mais detalhados \citep{ibge2019}. A revisão deslocou de forma relevante a divisa entre Amazônia e Cerrado em Mato Grosso, no Pará, no Tocantins e no Maranhão (Figura~\ref{fig:mapa}). Pela definição adotada neste artigo, segundo a qual um município pertence à divisa quando tem ao menos 5\% de sua área em cada bioma, há \ndivA{} municípios na divisa pelo mapa de 2004 e \ndivB{} pelo de 2019, dos quais \nambos{} aparecem nas duas. Em apenas \nestaveis{} deles a participação amazônica muda menos de 5 pontos percentuais entre os mapas.
-
-\begin{figure}[H]\centering
-\includegraphics[width=.85\linewidth]{figs/fig1_mapa_divisas.pdf}
-\caption{Divisa entre Amazônia e Cerrado pelos mapas de biomas do IBGE de 2004 e 2019}\label{fig:mapa}
-\nota{Municípios da divisa por qualquer dos dois mapas (ao menos 5\% da área em cada bioma). A cor indica a diferença entre a participação amazônica pelo mapa de 2019 e pelo de 2004, em pontos percentuais da área do município nos dois biomas. Fonte: elaborado pelos autores com os mapas do IBGE e a malha municipal de 2010, obtidos pelo pacote geobr \citep{geobr}.}
-\end{figure}
 
 \section{Dados}\label{sec:dados}
 
-\paragraph{Desmatamento e uso da terra (MapBiomas).} Usamos as estatísticas anuais da Coleção 11 do MapBiomas \citep{souza2020,mapbiomas2025} por município e bioma: desmatamento de vegetação primária e secundária e área de soja, pastagem e vegetação natural. O MapBiomas separa as partes de cada município pela delimitação de biomas de 2019. O painel da divisa tem 92 municípios, cada um com uma parte amazônica e uma parte de cerrado.
+\paragraph{Pontos de vegetação nativa.} A fonte principal é a amostra de pontos de \citet{heilmayr2020}, disponível no Harvard Dataverse. Cada ponto informa o ano em que foi desmatado (MapBiomas, Coleção 2, 2001--2016), o município, o bioma e a aptidão agrícola segundo \citet{soaresfilho2014}. A classificação de bioma da amostra segue o mapa de 2004: em Juína (MT), por exemplo, 49\% dos pontos estão no bioma Amazônia, e 50\% da área do município está no bioma por esse mapa. Mantemos os pontos com vegetação nativa em 2000 localizados nos \ndiv{} municípios da fronteira, num total de \npontos{} pontos.
 
-\paragraph{Amostra de pontos (mapa de 2004).} Os rasters anuais do MapBiomas só podem ser obtidos por meio do Google Earth Engine. Para observar o desmatamento segundo a delimitação legal, usamos a amostra de pontos de \citet{heilmayr2020}, disponível no Harvard Dataverse. Cada ponto informa o ano de desmatamento (Coleção 2 do MapBiomas, 2001--2016), o município, o bioma e a aptidão agrícola segundo \citet{soaresfilho2014}. Mantemos os 1,17 milhão de pontos com vegetação nativa em 2000. O campo de bioma dessa amostra segue o mapa de 2004. Em Juína (MT), por exemplo, 49\% dos pontos estão no bioma Amazônia, contra 50\% da área pelo mapa de 2004 e 84\% pelo de 2019; em Conceição do Araguaia (PA), os números são 98\%, 98\% e 61\%.
+\paragraph{Fronteira.} Um município pertence à fronteira quando ao menos 5\% de sua área está em cada bioma pelo mapa de 2004. A participação de cada município nos biomas foi calculada pela interseção dos polígonos do mapa de biomas com a malha municipal de 2010, obtidos pelo pacote geobr \citep{geobr}, em projeção de áreas iguais.
 
-\paragraph{Delimitação dos biomas.} Calculamos a participação de cada município nos biomas Amazônia e Cerrado pelos dois mapas do IBGE, por interseção dos polígonos em projeção de áreas iguais (SIRGAS 2000 / Brazil Polyconic). Os polígonos foram obtidos pelo pacote geobr \citep{geobr}. A participação amazônica é medida sobre a soma das áreas nos dois biomas, o que elimina as diferenças no tratamento de corpos d'água entre os mapas.
+\paragraph{Atividade predominante e uso da terra.} As áreas de pastagem, soja e agropecuária de cada município vêm da Coleção 11 do MapBiomas \citep{souza2020,mapbiomas2025}. Classificamos como pecuarista o município em que a pastagem ocupava mais da metade da área agropecuária em 2003--2005, antes da moratória. O MapBiomas também fornece o desmatamento primário anual de cada município, de 1995 a 2020, usado no desenho complementar.
 
-\paragraph{Produção agrícola.} A área e a produção de soja vêm da Produção Agrícola Municipal (PAM/IBGE), de 1995 a 2024.
-
-A Tabela~\ref{tab:descritivas} documenta o desacoplamento entre soja e desmatamento que motiva a literatura. Nos municípios produtores de soja antes da moratória, a área de soja na Amazônia triplicou entre 2001--2005 e 2009--2013, enquanto o desmatamento primário caiu 82\%. No Cerrado, a soja cresceu 24\% e o desmatamento caiu 39\%.
+A Tabela~\ref{tab:descritivas} compara os dois grupos. Os municípios pecuaristas têm em média \pasp\% da área agropecuária em pastagem e \sojp\% em soja; nos agrícolas, as proporções são \pasa\% e \soja\%. A Figura~\ref{fig:mapa} mostra que os municípios agrícolas se concentram no centro-norte de Mato Grosso. Nos municípios pecuaristas, as duas partes desmatavam a taxas praticamente iguais antes de 2006. Depois, as taxas caem em todas as partes, mas a parte legalmente amazônica desses municípios passa a desmatar menos que a parte de cerrado, sobretudo a partir de 2009 (Figura~\ref{fig:taxas}).
 
 \begin{table}[H]\centering\small
-\caption{Soja e desmatamento antes e depois da moratória: municípios sojicultores}\label{tab:descritivas}
-\begin{tabular}{lcccccc}
+\caption{Municípios da fronteira legal por atividade predominante}\label{tab:descritivas}
+\begin{tabular}{lcc}
 \toprule
- & \multicolumn{3}{c}{Amazônia (35 municípios)} & \multicolumn{3}{c}{Cerrado (292 municípios)} \\
-\cmidrule(lr){2-4}\cmidrule(lr){5-7}
-Média anual & 2001--05 & 2009--13 & Variação & 2001--05 & 2009--13 & Variação \\
+ & Pecuaristas & Agrícolas \\
 \midrule
-\tabinput tabs/tab1_descritivas.tex 
+\tabinput tabs/tab2_descritivas.tex
 \bottomrule
 \end{tabular}
-\nota{Municípios com ao menos 95\% da área em um bioma (mapa de 2019) e média de ao menos 1.000 ha de soja em 2001--2005. Fontes: PAM/IBGE e MapBiomas, Coleção 11.}
+\nota{Municípios com ao menos 5\% da área em cada bioma pelo mapa do IBGE de 2004. Pecuarista: pastagem acima de 50\% da área agropecuária em 2003--2005 (MapBiomas, Coleção 11). Taxas: pontos desmatados no ano como porcentagem dos pontos ainda com vegetação nativa no início do ano, amostra de \citet{heilmayr2020}.}
 \end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=.8\linewidth]{figs/fig1_mapa.pdf}
+\caption{Municípios da fronteira legal entre Amazônia e Cerrado}\label{fig:mapa}
+\nota{Municípios com ao menos 5\% da área em cada bioma pelo mapa do IBGE de 2004, coloridos pela participação da pastagem na área agropecuária em 2003--2005. Fonte: elaborado pelos autores com o mapa de biomas do IBGE, a malha municipal de 2010 (pacote geobr) e o MapBiomas.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=.95\linewidth]{figs/fig2_taxas.pdf}
+\caption{Taxa anual de desmatamento por parte do município}\label{fig:taxas}
+\nota{Pontos desmatados no ano como porcentagem dos pontos ainda com vegetação nativa. Amostra de \citet{heilmayr2020} nos municípios da fronteira legal.}
+\end{figure}
 
 \section{Estratégia empírica}\label{sec:estrategia}
 
-\subsection{Desenho da divisa}
+\subsection{Desenho da fronteira legal}
 
-O desenho principal da literatura compara a parte amazônica e a parte de cerrado do mesmo município. Seja $D_{mbt}$ o desmatamento na parte $b \in \{\text{Amazônia}, \text{Cerrado}\}$ do município $m$ no ano $t$. Estimamos, por pseudo-máxima verossimilhança de Poisson \citep{santossilva2006,correia2020},
+Seja $y_{mbt}$ o número de pontos desmatados no ano $t$ na parte $b \in \{\text{Amazônia}, \text{Cerrado}\}$ do município $m$, e $R_{mb,t-1}$ o número de pontos ainda com vegetação nativa no início do ano. Estimamos, por pseudo-máxima verossimilhança de Poisson \citep{santossilva2006,correia2020},
 \begin{equation}\label{eq:divisa}
-E[D_{mbt}] = \exp\left(\beta \, \text{Amz}_b \times \text{Pós}_t + \alpha_{mb} + \gamma_{mt}\right),
+E[y_{mbt}] = R_{mb,t-1} \exp\left(\beta \, \text{Amz}_b \times \text{Pós}_t + \alpha_{mb} + \gamma_{mt}\right),
 \end{equation}
-em que $\text{Pós}_t$ indica os anos a partir de 2006, $\alpha_{mb}$ são efeitos fixos de parte e $\gamma_{mt}$ são efeitos fixos de município por ano. Estes últimos absorvem qualquer choque comum às duas partes do município, como a lista de municípios prioritários, a restrição de crédito, preços e ações das prefeituras. O coeficiente $\beta$ mede a variação proporcional do desmatamento na parte amazônica em relação à parte de cerrado depois de 2006.
+em que $\text{Amz}_b$ indica a parte legalmente amazônica, $\alpha_{mb}$ são efeitos fixos de parte do município e $\gamma_{mt}$, efeitos fixos de município por ano. O coeficiente $\beta$ mede a variação proporcional da taxa de desmatamento na parte amazônica em relação à parte de cerrado do mesmo município. Os efeitos fixos de município por ano absorvem tudo o que atinge as duas partes por igual: preços, clima, ações das prefeituras, a lista de municípios prioritários e a aplicação municipal da restrição de crédito.
 
-A interpretação de $\beta$ como efeito da moratória exige que nenhuma outra política ou tendência atinja a parte amazônica de forma diferente da parte de cerrado. Essa hipótese falha se a queda for maior em floresta por razões não relacionadas à moratória, porque a parte amazônica tem mais floresta. Estimamos~\eqref{eq:divisa} com as partes definidas pelo mapa de 2019 (MapBiomas, em hectares) e pelo mapa de 2004 (pontos). Nos pontos, o resultado é o número de pontos desmatados no ano, e a exposição é o número de pontos ainda com vegetação nativa no início do ano, de modo que $\beta$ mede a variação da taxa de desmatamento.
-
-\subsection{Fronteira legal contra fronteira ecológica}
-
-Para separar a regra da paisagem, estimamos no nível do município
-\begin{equation}\label{eq:horse}
-E[D_{mt}] = \exp\left(\theta_L \, s^{2004}_m \times \text{Pós}_t + \theta_E \, s^{2019}_m \times \text{Pós}_t + \alpha_m + \delta_{u(m)t}\right),
-\end{equation}
-em que $s^{2004}_m$ e $s^{2019}_m$ são as participações amazônicas do município pelos mapas de 2004 e 2019, $\alpha_m$ são efeitos fixos de município e $\delta_{u(m)t}$ são efeitos fixos de unidade da federação por ano. A amostra inclui os \nmunB{} municípios que pertencem à divisa por qualquer dos dois mapas. Se a moratória (ou qualquer política definida pela fronteira legal) explica a queda, $\theta_L < 0$ e $\theta_E = 0$. Se a queda reflete o tipo de vegetação, $\theta_E < 0$ e $\theta_L = 0$. A identificação vem dos municípios em que as duas delimitações divergem.
+Reportamos duas definições do período posterior. A primeira começa em 2006, ano da moratória. A segunda começa em 2009, primeiro ano completo depois da restrição de crédito e ano dos acordos da carne. Para testar se a queda depende da atividade, estimamos~\eqref{eq:divisa} separadamente para municípios pecuaristas e agrícolas e com a interação $\text{Amz}_b \times \text{Pós}_t \times \text{Pec}_m$, em que $\text{Pec}_m$ indica município pecuarista. O estudo de evento substitui $\text{Pós}_t$ por indicadores de ano, com 2005 como referência.
 
 \subsection{Aptidão à soja}
 
-Um efeito da moratória deve ser maior onde a soja é viável. Dividimos os pontos de cada parte entre terra apta (aptidão 1 ou 2 em \citealp{soaresfilho2014}) e inapta, e estimamos a tripla diferença
+Se a moratória explicasse a queda, ela deveria ser maior em terra apta à soja. Dividimos os pontos de cada parte entre terra apta (aptidão 1 ou 2 em \citealp{soaresfilho2014}) e inapta e estimamos
 \begin{equation}\label{eq:tripla}
 E[y_{mbat}] = R_{mba,t-1} \exp\left(\lambda \, \text{Amz}_b \times \text{Apta}_a \times \text{Pós}_t + \alpha_{mba} + \gamma_{mbt} + \kappa_{mat}\right),
 \end{equation}
-em que $y_{mbat}$ é o número de pontos desmatados e $R_{mba,t-1}$, os pontos ainda com vegetação. Os efeitos fixos de município por parte por ano ($\gamma_{mbt}$) absorvem qualquer política que atinja toda a terra de uma parte, inclusive o DETER e a restrição de crédito; os de município por aptidão por ano ($\kappa_{mat}$) absorvem choques que atinjam a terra apta dos dois lados. O coeficiente $\lambda$ isola a parte da queda específica à terra apta à soja no bioma Amazônia.
+em que os efeitos fixos de município por parte por ano ($\gamma_{mbt}$) absorvem qualquer política que atinja toda a terra de uma parte, e os de município por aptidão por ano ($\kappa_{mat}$), choques comuns à terra apta dos dois lados. O coeficiente $\lambda$ mede a parte da queda específica à terra apta à soja no lado amazônico.
+
+\subsection{Desenho no nível do município}
+
+Como desenho complementar, usamos o desmatamento primário municipal do MapBiomas de 1995 a 2020 e a intensidade com que cada município é coberto pela fronteira legal:
+\begin{equation}\label{eq:mun}
+E[D_{mt}] = \exp\left(\theta \, s_m \times \text{Pós}_t + \phi \, s_m \times \text{Pós}_t \times \text{Pec}_m + \alpha_m + \delta_{u(m)t} + \mu_{\text{Pec}(m)t}\right),
+\end{equation}
+em que $s_m$ é a participação legalmente amazônica do município, $\alpha_m$ são efeitos fixos de município, $\delta_{u(m)t}$ de unidade da federação por ano e $\mu_{\text{Pec}(m)t}$ de grupo de atividade por ano.
 
 Em todas as especificações, os erros-padrão são agrupados por município.
 
 \section{Resultados}\label{sec:resultados}
 
-\subsection{O desenho da divisa com as duas delimitações}
+\subsection{A queda na fronteira legal e o papel da pecuária}
 
-A Tabela~\ref{tab:divisa} reporta o desenho da divisa. Com o MapBiomas e as partes definidas pelo mapa de 2019 (coluna 1), a parte amazônica reduz o desmatamento primário em \efprinc\% em relação à parte de cerrado depois de 2006. O estudo de evento não mostra diferenças antes de 2006, e a queda torna-se significativa a partir de 2009 (Figura~\ref{fig:evento}). Esse é o tipo de evidência que sustenta a atribuição da queda à moratória.
-
-A magnitude muda quando as partes seguem a delimitação legal. Com os pontos e o mapa de 2004 (colunas 4 a 6), a redução é de \efpontos\% no período completo, \efpontossem\% sem o ano de 2001 e \efpontosest\% nos municípios em que a divisa quase não mudou. A Figura~\ref{fig:evento} compara os dois estudos de evento: com a delimitação de 2004, os coeficientes posteriores a 2006 ficam entre zero e $-0{,}6$, sem a queda acentuada observada com a delimitação de 2019.
-
-\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
-\caption{Desenho da divisa: desmatamento na parte amazônica em relação à parte de cerrado}\label{tab:divisa}
-\begin{tabular}{lcccccc}
-\toprule
- & (1) & (2) & (3) & (4) & (5) & (6) \\
-\midrule
-\tabinput tabs/tab2_divisa.tex 
-\bottomrule
-\end{tabular}
-\nota{Poisson com efeitos fixos de parte do município e de município por ano. Colunas 1 a 3: desmatamento primário em hectares (MapBiomas, Coleção 11), partes pela delimitação de 2019. Colunas 4 a 6: pontos desmatados por ano com exposição igual aos pontos ainda com vegetação nativa (amostra de \citealp{heilmayr2020}, MapBiomas Coleção 2), partes pela delimitação de 2004. Municípios estáveis: participação amazônica muda menos de 5 p.p. entre os mapas. Erros-padrão agrupados por município entre parênteses. $^{*}$ $p<0{,}10$; $^{**}$ $p<0{,}05$; $^{***}$ $p<0{,}01$.}
-\end{table}
-
-\begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figs/fig3_evento_divisa.pdf}
-\caption{Estudo de evento do desenho da divisa com as delimitações de 2019 e de 2004}\label{fig:evento}
-\nota{Coeficientes de $\text{Amz}_b \times \mathbf{1}[t=k]$ na equação~\eqref{eq:divisa}, com 2005 como referência, e intervalos de 95\%. Em azul, MapBiomas Coleção 11 (hectares) e partes pela delimitação de 2019; em laranja, amostra de pontos (taxa) e partes pela delimitação de 2004.}
-\end{figure}
-
-A diferença entre as colunas não se deve apenas ao mapa. Nos municípios estáveis, em que os dois mapas praticamente coincidem, o MapBiomas Coleção 11 indica redução de \efmbest\% (coluna 3) e os pontos, de \efpontosest\% (coluna 6). Parte da distância entre os desenhos vem, portanto, da fonte dos dados: coleções diferentes do MapBiomas e medida em hectares contra taxa por ponto. O teste da subseção seguinte evita esse problema, porque usa uma única fonte de desmatamento e varia apenas a delimitação.
-
-\subsection{Fronteira legal contra fronteira ecológica}
-
-A Tabela~\ref{tab:horse} estima a equação~\eqref{eq:horse} com o desmatamento total de cada município, medido pelo MapBiomas. Isoladamente, as participações amazônicas pelos dois mapas estão associadas a quedas do desmatamento depois de 2006, o que era esperado, porque as duas medidas são correlacionadas. Quando entram juntas (coluna 3), o coeficiente da participação pelo mapa de 2019 é \bjuntoE{} ($p=\pjuntoE$), e o da participação pelo mapa de 2004 torna-se positivo e não significativo (\bjuntoL, $p=\pjuntoL$). Mantida constante a participação na floresta, a parcela do município sob a regra da moratória não reduz o desmatamento.
+A Tabela~\ref{tab:divisa} reporta o desenho da fronteira legal. Na amostra completa (coluna 1), a taxa de desmatamento na parte legalmente amazônica cai \efA\% em relação à parte de cerrado a partir de 2006 e 19\% a partir de 2009. A queda vem dos municípios pecuaristas (coluna 2), nos quais é de \efApec\% a partir de 2006 e de \efApecnove\% a partir de 2009 ($p=\pApecnove$). Nos municípios agrícolas (coluna 3), o coeficiente é próximo de zero nas duas definições. A interação com o indicador de município pecuarista (coluna 4) é negativa nos dois painéis e significativa a partir de 2009 (\bintnove, $p=\pintnove$). Com o período posterior iniciado em 2006, a diferença entre os grupos tem o mesmo sinal, mas não é estatisticamente significativa ($p=\pint$), o que reflete em parte o número reduzido de municípios agrícolas.
 
 \begin{table}[H]\centering\small
-\caption{Fronteira legal (mapa de 2004) e fronteira ecológica (mapa de 2019)}\label{tab:horse}
-\begin{tabular}{lccc}
+\caption{Desenho da fronteira legal: desmatamento na parte legalmente amazônica em relação à parte de cerrado}\label{tab:divisa}
+\begin{tabular}{lcccc}
 \toprule
- & (1) & (2) & (3) \\
+ & (1) & (2) & (3) & (4) \\
+ & Todos & Pecuaristas & Agrícolas & Interação \\
 \midrule
-\tabinput tabs/tab3_legal_ecologica.tex 
+\tabinput tabs/tab3_divisa.tex
 \bottomrule
 \end{tabular}
-\nota{Poisson do desmatamento primário municipal (MapBiomas, Coleção 11), 1995--2020, com efeitos fixos de município e de UF por ano. Amostra: municípios da divisa por qualquer dos mapas. Participação amazônica medida sobre a área do município nos biomas Amazônia e Cerrado. Erros-padrão agrupados por município entre parênteses. $^{*}$ $p<0{,}10$; $^{**}$ $p<0{,}05$; $^{***}$ $p<0{,}01$.}
+\nota{Poisson do número de pontos desmatados por parte do município e ano, com exposição igual aos pontos ainda com vegetação nativa, efeitos fixos de parte do município e de município por ano. Amostra de \citet{heilmayr2020}, 2001--2016; partes pelo mapa de biomas do IBGE de 2004. Erros-padrão agrupados por município entre parênteses. $^{*}$ $p<0{,}10$; $^{**}$ $p<0{,}05$; $^{***}$ $p<0{,}01$.}
 \end{table}
 
-A Figura~\ref{fig:horse} apresenta a versão dinâmica da coluna 3. Antes de 2006, os coeficientes das duas participações são próximos de zero. Depois de 2009, os coeficientes da participação pelo mapa de 2019 tornam-se negativos e da ordem de $-1{,}5$ a $-2$, enquanto os da participação pelo mapa de 2004 permanecem próximos de zero ou positivos. O padrão é o esperado se a queda acompanha a vegetação, e não a fronteira legal.
+A Figura~\ref{fig:evento} apresenta o estudo de evento por grupo. Nos municípios pecuaristas, os coeficientes de 2002 a 2004 são próximos de zero, os de 2006 a 2008 permanecem pequenos e a queda se aprofunda a partir de 2009, chegando a cerca de $-0{,}6$ entre 2011 e 2015. O coeficiente de 2001 é negativo, o que explica por que a estimativa aumenta quando esse ano é excluído (de \efApec\% para \efApecsem\%). Nos municípios agrícolas, os coeficientes são imprecisos e não mostram padrão claro depois de 2006. A cronologia da queda nos municípios pecuaristas coincide mais com a restrição de crédito, obrigatória a partir de julho de 2008, e com os acordos da carne, de 2009, do que com a moratória, de 2006.
 
 \begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figs/fig4_evento_legal_ecologica.pdf}
-\caption{Estudo de evento: participações amazônicas pelos mapas de 2004 e de 2019}\label{fig:horse}
-\nota{Coeficientes de $s^{2004}_m \times \mathbf{1}[t=k]$ e $s^{2019}_m \times \mathbf{1}[t=k]$, estimados conjuntamente, com 2005 como referência e intervalos de 95\%. Poisson do desmatamento primário municipal com efeitos fixos de município e de UF por ano; \nmunB{} municípios.}
+\includegraphics[width=.9\linewidth]{figs/fig3_evento.pdf}
+\caption{Estudo de evento do desenho da fronteira legal, por atividade predominante}\label{fig:evento}
+\nota{Coeficientes de $\text{Amz}_b \times \mathbf{1}[t=k]$ na equação~\eqref{eq:divisa}, estimada separadamente para cada grupo, com 2005 como referência, e intervalos de 95\%.}
 \end{figure}
 
-\section{Mecanismos}\label{sec:mecanismos}
+\subsection{A queda não é específica da soja}
 
-\subsection{A queda é específica da soja?}
-
-A Tabela~\ref{tab:aptidao} reporta a tripla diferença da equação~\eqref{eq:tripla}. Na divisa, a parte amazônica não reduz o desmatamento em terra inapta à soja em relação à parte de cerrado, e a redução em terra apta é pequena e não significativa. A tripla diferença indica uma queda adicional de \triplaef\% na terra apta da parte amazônica, sem significância estatística ($p=\triplap$). As especificações alternativas apontam na mesma direção, e nenhuma é significativa a 10\%. O estudo de evento, além disso, mostra coeficientes positivos em 2002 e 2003 (teste conjunto dos coeficientes pré-2005: $p=\prep$), o que impede leitura causal mesmo do ponto estimado (Figura~\ref{fig:aptidao}).
+A Tabela~\ref{tab:aptidao} reporta a tripla diferença da equação~\eqref{eq:tripla}. Na terra inapta à soja, a parte legalmente amazônica não reduz o desmatamento em relação à parte de cerrado; na terra apta, a redução é pequena e significativa apenas a 10\%. A tripla diferença indica queda adicional na terra apta da parte amazônica (\btripla), sem significância estatística ($p=\ptripla$). Os dois resultados desta seção, a ausência de efeito nos municípios agrícolas e a ausência de efeito específico na terra apta, apontam contra a moratória como principal canal da queda.
 
 \begin{table}[H]\centering\footnotesize
-\caption{Aptidão à soja e desmatamento: amostra de pontos}\label{tab:aptidao}\setlength{\tabcolsep}{4pt}
+\caption{Aptidão à soja e desmatamento na fronteira legal}\label{tab:aptidao}\setlength{\tabcolsep}{4pt}
 \begin{tabular}{lccccc}
 \toprule
  & Coef. & EP & $p$ & Municípios & Obs. \\
 \midrule
-\tabinput tabs/tab4_aptidao.tex 
+\tabinput tabs/tab4_aptidao.tex
 \bottomrule
 \end{tabular}
-\nota{Poisson do número de pontos desmatados por célula (município $\times$ parte $\times$ aptidão $\times$ ano), com exposição igual aos pontos ainda com vegetação nativa. Duas primeiras linhas: efeitos fixos de célula e de município por ano, em cada classe de aptidão. Triplas: efeitos fixos de célula, município $\times$ parte $\times$ ano e município $\times$ aptidão $\times$ ano; na última linha, efeitos fixos de célula, município por ano e aptidão $\times$ UF $\times$ ano. Aptidão de \citet{soaresfilho2014}; partes pela delimitação de 2004. Erros-padrão agrupados por município.}
+\nota{Poisson do número de pontos desmatados por célula (município $\times$ parte $\times$ aptidão $\times$ ano), com exposição igual aos pontos ainda com vegetação nativa. Duas primeiras linhas: efeitos fixos de célula e de município por ano, em cada classe de aptidão. Tripla: efeitos fixos de célula, município $\times$ parte $\times$ ano e município $\times$ aptidão $\times$ ano. Pós a partir de 2006. Aptidão de \citet{soaresfilho2014}. Erros-padrão agrupados por município.}
 \end{table}
 
-A Tabela~\ref{tab:taxas} mostra por quê. A taxa anual de desmatamento caiu entre 56\% e 68\% em todas as combinações de bioma e aptidão, inclusive na terra inapta à soja e no Cerrado, que não é coberto pela moratória. A queda foi generalizada, e não concentrada onde a moratória deveria ter efeito.
+\subsection{Evidência no nível do município}
 
-\begin{table}[H]\centering\small
-\caption{Taxa anual de desmatamento nos municípios da divisa, por parte e aptidão}\label{tab:taxas}
-\begin{tabular}{llccc}
+A Tabela~\ref{tab:municipio} estima a equação~\eqref{eq:mun}. Entre os municípios pecuaristas (coluna 2), uma participação legalmente amazônica maior está associada a queda do desmatamento depois de 2006 (\bBpec); entre os agrícolas (coluna 3), a associação é positiva e não significativa. A interação (coluna 4) é negativa e significativa (\bBint, $p=\pBint$). Esse desenho, contudo, tem pré-tendência: no estudo de evento, a diferença entre os grupos já diminuía antes de 2005 (teste conjunto, $p<0{,}001$). Quando o período começa em 2001 (coluna 5), a interação cai para \bBintdois{} ($p=\pBintdois$). Por isso tratamos o desenho municipal como evidência complementar, consistente em direção, mas menos limpa que o desenho da fronteira legal.
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Participação legalmente amazônica e desmatamento municipal}\label{tab:municipio}
+\begin{tabular}{lccccc}
 \toprule
-Parte (mapa 2004) & Aptidão à soja & 2001--2005 & 2006--2016 & Variação \\
+ & (1) & (2) & (3) & (4) & (5) \\
+ & Todos & Pecuaristas & Agrícolas & Interação & Interação \\
 \midrule
-\tabinput tabs/tab4b_taxas.tex 
+\tabinput tabs/tab5_municipio.tex
 \bottomrule
 \end{tabular}
-\nota{Pontos desmatados no ano como porcentagem dos pontos ainda com vegetação nativa no início do ano. Fonte: amostra de \citet{heilmayr2020}.}
+\nota{Poisson do desmatamento primário municipal (MapBiomas, Coleção 11) com efeitos fixos de município e de UF por ano; colunas 4 e 5 incluem efeitos fixos de grupo de atividade por ano. Participação legalmente amazônica pelo mapa do IBGE de 2004; Pós a partir de 2006. Erros-padrão agrupados por município entre parênteses. $^{*}$ $p<0{,}10$; $^{**}$ $p<0{,}05$; $^{***}$ $p<0{,}01$.}
 \end{table}
 
-\begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figs/fig5_evento_aptidao.pdf}
-\caption{Estudo de evento da tripla diferença por aptidão à soja}\label{fig:aptidao}
-\nota{Coeficientes de $\text{Amz}_b \times \text{Apta}_a \times \mathbf{1}[t=k]$ na equação~\eqref{eq:tripla}, com 2005 como referência, e intervalos de 95\%.}
-\end{figure}
-
-\subsection{Atividade predominante e uso da terra}
-
-Se a queda refletisse a moratória, deveria ser maior em municípios onde a soja tem peso. O Painel A da Tabela~\ref{tab:pecuaria} mostra o oposto. Classificando os municípios da divisa pela atividade predominante em 2003--2005, a parte amazônica dos \npec{} municípios pecuaristas reduz o desmatamento em \efpec\%, enquanto nos \nagr{} municípios agrícolas a redução é de \efagr\% e não significativa; a diferença entre os grupos é significativa. O padrão coincide com o encontrado por \citet{assuncao2020} para a restrição de crédito, cujo efeito se concentrou em municípios pecuaristas, e com a expectativa de que a fiscalização voltada à floresta afete sobretudo a abertura de pastagens.
-
-O Painel B mostra a dinâmica do uso da terra na parte amazônica. A área de soja cresce, a pastagem diminui e a vegetação natural fica praticamente estável, o que indica expansão da soja sobre pastagens já abertas. Esse desacoplamento é compatível com a moratória, mas também com qualquer política que encareça a abertura de novas áreas. Como as séries de soja e pastagem já divergiam antes de 2006, esses coeficientes descrevem o mecanismo, sem interpretação causal.
-
-\begin{table}[H]\centering\small
-\caption{Heterogeneidade por atividade e uso da terra na parte amazônica}\label{tab:pecuaria}
-\begin{tabular}{lcccc}
-\toprule
- & Municípios & Coef. & EP & Efeito \\
-\midrule
-\multicolumn{5}{l}{\textit{Painel A. Desmatamento primário: parte amazônica $\times$ Pós-2006}} \\
-\tabinput tabs/tab5_pecuaria_mecanismo.tex 
-\bottomrule
-\end{tabular}
-\nota{Desenho da divisa (equação~\ref{eq:divisa}) com o MapBiomas, Coleção 11, e partes pela delimitação de 2019. Painel A: 1995--2020; município pecuarista quando a pastagem ocupa mais de 50\% da área agropecuária em 2003--2005. Painel B: 1998--2020. Erros-padrão agrupados por município. $^{*}$ $p<0{,}10$; $^{**}$ $p<0{,}05$; $^{***}$ $p<0{,}01$.}
-\end{table}
+No mesmo desenho, a área de pastagem cresce menos depois de 2006 nos municípios pecuaristas com maior participação legalmente amazônica (\bpast, $p=\ppast$), o que é compatível com uma desaceleração da abertura de pastagens no lado amazônico.
 
 \section{Discussão e limitações}\label{sec:discussao}
 
-Os resultados apontam na mesma direção: a queda do desmatamento na divisa acompanha a fronteira ecológica, atinge terra apta e inapta à soja e concentra-se em municípios pecuaristas. Essa combinação é difícil de conciliar com a moratória como mecanismo principal e compatível com políticas que atuaram sobre o desmatamento florestal em geral, como a fiscalização orientada pelo DETER \citep{assuncao2023}. Isso não significa que a moratória não teve efeito. Com a delimitação legal, a queda relativa da parte amazônica é de \efpontos\% a \efpontosest\%, magnitude que funciona como limite superior plausível para o efeito da moratória dentro da divisa.
+Os resultados mostram que a fronteira legal do bioma Amazônia importou sobretudo para a pecuária. Três características da queda apontam nessa direção: ela se concentra nos municípios pecuaristas e está ausente nos agrícolas, não é maior na terra apta à soja e se aprofunda a partir de 2009, e não de 2006.
 
-O estudo tem limitações. Primeiro, os rasters do MapBiomas não foram usados; com eles, seria possível recortar o desmatamento pelas quatro combinações das duas delimitações e comparar diretamente terra legalmente do Cerrado e ecologicamente amazônica com terra legal e ecologicamente amazônica. Esse é o teste mais limpo e é a principal extensão prevista. Segundo, a medida de desmatamento primário no Cerrado inclui formações savânicas e campestres, mais difíceis de classificar; um erro de medição que varie no tempo de forma diferente entre floresta e savana poderia reproduzir parte do padrão encontrado. Terceiro, as amostras têm entre 28 e 102 municípios, o que recomenda inferência por \textit{wild cluster bootstrap}. Quarto, as participações pelos dois mapas são correlacionadas, e a identificação da Tabela~\ref{tab:horse} depende do subconjunto de municípios em que a divisa mudou.
+Como os efeitos fixos de município por ano absorvem o que é comum às duas partes do município, a explicação precisa envolver regras, ou sua aplicação, que variem com a localização do imóvel. Uma hipótese é a combinação entre condicionalidades e regras ambientais mais rígidas na parte amazônica. A Resolução 3.545 e os acordos da carne exigem que o produtor comprove regularidade ambiental para obter crédito ou vender gado \citep{assuncao2020,gibbs2016}. Pelo Código Florestal, a reserva legal exigida em imóveis com floresta na Amazônia Legal é de 80\% da área, contra 35\% em imóveis com cerrado. Uma mesma exigência de regularidade é, assim, mais difícil de cumprir para quem desmata do lado amazônico, e o custo de desmatar sobe mais justamente onde a pecuária é a atividade que avança sobre a vegetação nativa. A fiscalização orientada pelo DETER, voltada à supressão de floresta \citep{assuncao2023}, pode reforçar esse efeito. Os dados deste artigo não permitem separar esses canais.
+
+O estudo tem limitações. Primeiro, há apenas \nagr{} municípios agrícolas na fronteira, o que reduz a precisão da comparação entre grupos; a diferença é significativa a partir de 2009, mas não com o período iniciado em 2006. Segundo, a definição do período posterior a partir de 2009 é motivada pela cronologia das políticas de crédito e da carne, mas os resultados com o período a partir de 2006 também são reportados. Terceiro, a amostra de pontos termina em 2016 e usa uma coleção antiga do MapBiomas; os rasters das coleções recentes, que permitiriam recortar o desmatamento pela fronteira de 2004 até 2024, só podem ser obtidos pelo Google Earth Engine. Quarto, a parte legalmente amazônica difere da parte de cerrado também na vegetação, o que torna difícil distinguir o efeito das regras do efeito de políticas que atuam sobre a floresta onde quer que ela esteja. Quinto, as amostras têm de 11 a 86 municípios, o que recomenda inferência por \textit{wild cluster bootstrap}.
 
 \section{Conclusão}\label{sec:conclusao}
 
-Este artigo mostra que a comparação entre os dois lados da divisa entre Amazônia e Cerrado, usada para avaliar a Moratória da Soja, mistura a fronteira legal da política com a fronteira ecológica entre floresta e savana. A revisão do mapa de biomas do IBGE em 2019 permite separar as duas. Os resultados indicam que a queda do desmatamento segue a fronteira ecológica, não é específica da terra apta à soja e se concentra em municípios pecuaristas. A maior parte da redução atribuída à moratória pelos desenhos baseados no bioma parece refletir uma retração do desmatamento florestal comum a outras políticas do período.
+Este artigo examinou o desmatamento dos dois lados da fronteira legal entre Amazônia e Cerrado, a fronteira usada pela Moratória da Soja e pela restrição de crédito rural. A parte legalmente amazônica dos municípios da fronteira passou a desmatar menos que a parte de cerrado, mas apenas onde a pecuária predomina, sem efeito específico na terra apta à soja e com uma queda que se aprofunda a partir de 2009. O padrão indica que a fronteira legal importou sobretudo para a pecuária, e não para a soja.
 
-Para a política ambiental, a implicação é dupla. Os compromissos de cadeia produtiva podem ter efeito menor do que o sugerido pelas comparações entre biomas, e a avaliação desses compromissos deve considerar o que mais muda na fronteira escolhida para aplicá-los. Para a pesquisa aplicada, o exercício ilustra um cuidado geral com desenhos de fronteira: quando a linha administrativa acompanha uma descontinuidade natural, revisões da linha, como a do mapa de biomas, oferecem uma oportunidade de separar o efeito da regra do efeito da paisagem.
+Para a política ambiental, a implicação é que instrumentos que condicionam o acesso a crédito e a mercados à regularidade ambiental do imóvel podem ter efeito importante sobre a pecuária, atividade que responde pela maior parte da abertura de áreas na região. A avaliação de compromissos voltados a uma única cadeia, como a moratória, deve considerar as demais regras que vigoram na mesma fronteira e as atividades que elas atingem.
 
 \bibliographystyle{plainnat-pt}
 \bibliography{referencias}
