@@ -160,6 +160,46 @@ Leitura:
 - Conclusão provisória: com aptidão, a evidência de um efeito próprio da moratória dentro da divisa é fraca; a queda no bioma é
   ampla e atinge também terra inapta à soja, padrão mais compatível com políticas gerais de comando e controle.
 
+## 6c. Divisa pelo mapa de biomas do IBGE de 2004 (`05a_biomas_2004.py`, `05_divisa_2004.py`)
+
+A moratória (e a Res. 3.545) usam o mapa de biomas do IBGE de **2004**; o MapBiomas col. 11 separa as partes pelo mapa de **2019**,
+que deslocou a divisa. Polígonos dos dois mapas e malha municipal de 2010: pacote geobr (Ipea). Os rasters do MapBiomas só podem ser
+baixados pelo Google Earth Engine (com conta), então não foi possível recortar o desmatamento pixel a pixel pela divisa de 2004.
+
+- Divisa (≥ 5% da área em cada bioma): 86 municípios pelo mapa de 2004, 93 pelo de 2019, 77 em ambos. A participação amazônica
+  dos municípios da divisa de 2019 muda, em média, 13 p.p. entre os mapas. Em 28 municípios a mudança é < 5 p.p. ("divisa estável").
+- Os pontos de Heilmayr et al. seguem o mapa de 2004 (ex.: Juína, 49% dos pontos na Amazônia; mapa 2004 = 50%, 2019 = 84%;
+  Nova Mutum 8% / 8% / 31%; Conceição do Araguaia 98% / 98% / 61%).
+
+| Desenho (Poisson; parte amazônica × pós-2006) | Coef. | EP | Efeito |
+|---|---|---|---|
+| Pontos (mapa 2004), divisa 2004, 2001–2016 | −0,121 | 0,063 | −11% (p = 0,05) |
+| Pontos (mapa 2004), divisa 2004, 2002–2016 | −0,213 | 0,070 | −19% |
+| Pontos (mapa 2004), divisa estável, 2001–2016 | −0,275 | 0,081 | −24% |
+| MapBiomas 11 (mapa 2019), divisa 2019, 2001–2016 | −0,654 | 0,085 | −48% |
+| MapBiomas 11, divisa estável, 2001–2016 | −0,761 | 0,103 | −53% |
+| MapBiomas 11, divisa estável, 2001–2016, taxa (exposição = vegetação natural em t−1) | −0,757 | 0,098 | −53% |
+
+**Teste no nível do município** (desmatamento primário total; EF município e UF × ano; 102 municípios da divisa por qualquer mapa,
+1995–2020): participação amazônica × pós-2006.
+
+| Regressor | Sozinho | Juntos |
+|---|---|---|
+| Participação pelo mapa de 2004 (o da política) | −0,434 (0,259) | +0,335 (0,491) |
+| Participação pelo mapa de 2019 | −0,565 (0,220) | **−0,836 (0,426)** |
+
+Leitura:
+1. O mapa explica parte da discrepância: com a divisa de 2004, o efeito do bioma nos pontos é pequeno (−11% a −19%).
+2. Mas não explica tudo: nos 28 municípios em que a divisa quase não mudou, os pontos dão −24% e o MapBiomas 11 dá −53%. O restante
+   vem da fonte (coleção 2 vs. 11, amostra de pontos vs. área total).
+3. No nível do município, a queda acompanha a fronteira **ecológica** (mapa de 2019), não a fronteira **legal** (mapa de 2004)
+   usada pela moratória e pela Res. 3.545. Quando as duas entram juntas, só a de 2019 importa. Isso sugere que a queda reflete a
+   diferença entre floresta e savana (por exemplo, fiscalização por satélite voltada à floresta) mais do que a regra da moratória.
+   Ressalvas: as duas participações são correlacionadas, os EP são grandes e o teste não separa partes dentro do município.
+4. Conclusão: o −56% do desenho original não é efeito da moratória; mede, em boa parte, uma queda maior do desmatamento em áreas
+   florestais. Para um efeito da moratória com a fronteira legal, a estimativa mais defensável é a dos pontos com mapa de 2004:
+   −11% a −24% para todo tipo de terra, sem efeito específico da terra apta à soja (seção 6b).
+
 ## 7. Próximos passos
 
 1. Transições pastagem → soja por bioma (estatísticas de transição do MapBiomas) e rebanho bovino (PPM) para o deslocamento indireto.
