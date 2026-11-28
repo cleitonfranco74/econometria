@@ -1,0 +1,1067 @@
+{
+ "n_mun": 92,
+ "n_sojicultor": 33,
+ "n_pec": 81,
+ "soja_share_media": 0.06742375729013203,
+ "soja_share_dp": 0.17718403764232346,
+ "soja_share_sojic": 0.166335081295196,
+ "soja_share_nao": 0.01210047437204543,
+ "corr_soja_pec": -0.8021338884820304,
+ "(1) divisa": {
+  "trat": {
+   "coef": -0.8247795941247663,
+   "ep": 0.1105221545444252,
+   "p": 8.482103908136196e-14
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(2) x sojicultor": {
+  "trat": {
+   "coef": -1.0199674313325682,
+   "ep": 0.17140353068515599,
+   "p": 2.6703195210586728e-09
+  },
+  "tri_soj": {
+   "coef": 0.3190892557787514,
+   "ep": 0.20978213785541586,
+   "p": 0.12824712895479107
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(3) x participa\u00e7\u00e3o da soja": {
+  "trat": {
+   "coef": -0.8725748639367812,
+   "ep": 0.10664168202394722,
+   "p": 2.220446049250313e-16
+  },
+  "tri_z": {
+   "coef": 0.2245061020140835,
+   "ep": 0.10371299262080337,
+   "p": 0.03041171121853581
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(4) x pecuarista": {
+  "trat": {
+   "coef": -0.24723901047926178,
+   "ep": 0.20864131989153567,
+   "p": 0.23601925399853618
+  },
+  "tri_pec": {
+   "coef": -0.6730809129729524,
+   "ep": 0.2429925952005009,
+   "p": 0.005606236687376587
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(5) soja e pecu\u00e1ria juntas": {
+  "trat": {
+   "coef": -0.642356094363333,
+   "ep": 0.41101226175444655,
+   "p": 0.11808468588076426
+  },
+  "tri_z": {
+   "coef": 0.15587020111328165,
+   "ep": 0.1877880617451437,
+   "p": 0.40652038843196037
+  },
+  "tri_pec": {
+   "coef": -0.2518194039004158,
+   "ep": 0.4658197453095403,
+   "p": 0.5887873884945418
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(6) p\u00f3s a partir de 2009, x participa\u00e7\u00e3o da soja": {
+  "trat": {
+   "coef": -1.0396191625451126,
+   "ep": 0.14226128901133822,
+   "p": 2.715605518233133e-13
+  },
+  "tri_z": {
+   "coef": 0.3072664434313754,
+   "ep": 0.11157335916534332,
+   "p": 0.005888238982705518
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(7) s\u00f3 munic\u00edpios sojicultores, x participa\u00e7\u00e3o da soja": {
+  "trat": {
+   "coef": -0.814890712850407,
+   "ep": 0.12877735480971214,
+   "p": 2.485138761443295e-10
+  },
+  "tri_z": {
+   "coef": 0.24441770192241247,
+   "ep": 0.13531478391664586,
+   "p": 0.07087309816731024
+  },
+  "n": 1518,
+  "n_mun": 33
+ },
+ "(8) desmatamento total (prim\u00e1rio + secund\u00e1rio), x participa\u00e7\u00e3o da soja": {
+  "trat": {
+   "coef": -0.7266388614991324,
+   "ep": 0.09925178519390458,
+   "p": 2.4580337765200966e-13
+  },
+  "tri_z": {
+   "coef": 0.2084716085947619,
+   "ep": 0.09240181756253249,
+   "p": 0.024061748257149018
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "evento_divisa": [
+  {
+   "ano": 1998,
+   "coef": 0.031009290137928032,
+   "ep": 0.21108511922750486
+  },
+  {
+   "ano": 1999,
+   "coef": 0.3749865134890493,
+   "ep": 0.19775762291488086
+  },
+  {
+   "ano": 2000,
+   "coef": 0.18661469298557923,
+   "ep": 0.19276481217049476
+  },
+  {
+   "ano": 2001,
+   "coef": 0.08324090251567523,
+   "ep": 0.18635690858924567
+  },
+  {
+   "ano": 2002,
+   "coef": 0.014387758393822156,
+   "ep": 0.17750507308476776
+  },
+  {
+   "ano": 2003,
+   "coef": 0.1138665970194235,
+   "ep": 0.14969209653372598
+  },
+  {
+   "ano": 2004,
+   "coef": -0.01449610188396976,
+   "ep": 0.1166823203487243
+  },
+  {
+   "ano": 2005,
+   "coef": 0.0,
+   "ep": 0.0
+  },
+  {
+   "ano": 2006,
+   "coef": -0.2513527164048586,
+   "ep": 0.14662653859130212
+  },
+  {
+   "ano": 2007,
+   "coef": -0.21835283602939495,
+   "ep": 0.1547104264058762
+  },
+  {
+   "ano": 2008,
+   "coef": -0.07469366198113067,
+   "ep": 0.1770139584768903
+  },
+  {
+   "ano": 2009,
+   "coef": -0.9014418039063178,
+   "ep": 0.1829685677092056
+  },
+  {
+   "ano": 2010,
+   "coef": -0.7755919560598302,
+   "ep": 0.15318290924680386
+  },
+  {
+   "ano": 2011,
+   "coef": -0.40790076652840546,
+   "ep": 0.15011715424675667
+  },
+  {
+   "ano": 2012,
+   "coef": -0.7447692030114225,
+   "ep": 0.16529411005589717
+  },
+  {
+   "ano": 2013,
+   "coef": -0.8679252473770731,
+   "ep": 0.15813270914601174
+  },
+  {
+   "ano": 2014,
+   "coef": -1.2119628875445823,
+   "ep": 0.22056977677953202
+  },
+  {
+   "ano": 2015,
+   "coef": -0.939050779039658,
+   "ep": 0.23953192629428086
+  },
+  {
+   "ano": 2016,
+   "coef": -1.2459519060964308,
+   "ep": 0.250553757183806
+  },
+  {
+   "ano": 2017,
+   "coef": -1.061489009468303,
+   "ep": 0.2175860139646355
+  },
+  {
+   "ano": 2018,
+   "coef": -1.25364641527889,
+   "ep": 0.31474044582718885
+  },
+  {
+   "ano": 2019,
+   "coef": -1.0523764938553295,
+   "ep": 0.25693217729376494
+  },
+  {
+   "ano": 2020,
+   "coef": -1.070772608186409,
+   "ep": 0.26431144837123616
+  }
+ ],
+ "evento_tripla": [
+  {
+   "ano": 1998,
+   "coef": -0.42295935752888764,
+   "ep": 0.23725864384961803
+  },
+  {
+   "ano": 1999,
+   "coef": -0.2628843542690974,
+   "ep": 0.21140843147630953
+  },
+  {
+   "ano": 2000,
+   "coef": -0.2917745652772106,
+   "ep": 0.20110052690952676
+  },
+  {
+   "ano": 2001,
+   "coef": -0.28168939376773533,
+   "ep": 0.19230489620866958
+  },
+  {
+   "ano": 2002,
+   "coef": -0.21172470466785182,
+   "ep": 0.19573340220215332
+  },
+  {
+   "ano": 2003,
+   "coef": -0.13184670280151106,
+   "ep": 0.14185680963276281
+  },
+  {
+   "ano": 2004,
+   "coef": -0.04324634308239863,
+   "ep": 0.12518805457953905
+  },
+  {
+   "ano": 2005,
+   "coef": 0.0,
+   "ep": 0.0
+  },
+  {
+   "ano": 2006,
+   "coef": -0.25754312791065725,
+   "ep": 0.13009131833824192
+  },
+  {
+   "ano": 2007,
+   "coef": -0.1753729896369076,
+   "ep": 0.0934657761637064
+  },
+  {
+   "ano": 2008,
+   "coef": -0.1738224303716174,
+   "ep": 0.18297573037420214
+  },
+  {
+   "ano": 2009,
+   "coef": -0.09736493144401784,
+   "ep": 0.16283264447616344
+  },
+  {
+   "ano": 2010,
+   "coef": -0.13970462495167346,
+   "ep": 0.19534278274100275
+  },
+  {
+   "ano": 2011,
+   "coef": -0.12759002886351953,
+   "ep": 0.14837498868647991
+  },
+  {
+   "ano": 2012,
+   "coef": 0.03575176940344089,
+   "ep": 0.21241948032164937
+  },
+  {
+   "ano": 2013,
+   "coef": -0.06841086853210854,
+   "ep": 0.18931283125263737
+  },
+  {
+   "ano": 2014,
+   "coef": 0.037223041884542306,
+   "ep": 0.17071379421647476
+  },
+  {
+   "ano": 2015,
+   "coef": 0.24484299793081915,
+   "ep": 0.21592757167825544
+  },
+  {
+   "ano": 2016,
+   "coef": 0.38221129427458655,
+   "ep": 0.20098718321489617
+  },
+  {
+   "ano": 2017,
+   "coef": 0.29406785166544586,
+   "ep": 0.25520978734892114
+  },
+  {
+   "ano": 2018,
+   "coef": 0.33756550515632044,
+   "ep": 0.20469999708376058
+  },
+  {
+   "ano": 2019,
+   "coef": 0.33206563369948866,
+   "ep": 0.18907073535212582
+  },
+  {
+   "ano": 2020,
+   "coef": 0.4030999929456164,
+   "ep": 0.21963403804013962
+  }
+ ],
+ "evento_tripla_pre_p": 5.5189754029033094e-08,
+ "trajetorias": [
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 1998,
+   "desmat_prim_ha": 109046.39996646103
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 1999,
+   "desmat_prim_ha": 132716.6528741573
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2000,
+   "desmat_prim_ha": 108424.63772489008
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2001,
+   "desmat_prim_ha": 117542.14657066626
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2002,
+   "desmat_prim_ha": 100056.04160734882
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2003,
+   "desmat_prim_ha": 134417.3429714472
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2004,
+   "desmat_prim_ha": 106709.88584631987
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2005,
+   "desmat_prim_ha": 89256.46893583915
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2006,
+   "desmat_prim_ha": 70162.42102681259
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2007,
+   "desmat_prim_ha": 50073.735809765545
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2008,
+   "desmat_prim_ha": 47792.35797991947
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2009,
+   "desmat_prim_ha": 28748.539594342055
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2010,
+   "desmat_prim_ha": 24101.538895111073
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2011,
+   "desmat_prim_ha": 27802.17960734259
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2012,
+   "desmat_prim_ha": 23931.34719179078
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2013,
+   "desmat_prim_ha": 25839.511842132557
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2014,
+   "desmat_prim_ha": 19089.38155770879
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2015,
+   "desmat_prim_ha": 21350.871557293667
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2016,
+   "desmat_prim_ha": 24893.59696564945
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2017,
+   "desmat_prim_ha": 19583.23102268682
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2018,
+   "desmat_prim_ha": 21225.485721075445
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2019,
+   "desmat_prim_ha": 23355.340178253184
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2020,
+   "desmat_prim_ha": 22414.67593927612
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 1998,
+   "desmat_prim_ha": 56412.276702416755
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 1999,
+   "desmat_prim_ha": 51442.91055378425
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2000,
+   "desmat_prim_ha": 44197.1356270935
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2001,
+   "desmat_prim_ha": 53271.73572610477
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2002,
+   "desmat_prim_ha": 53736.01922118496
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2003,
+   "desmat_prim_ha": 82930.01050962614
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2004,
+   "desmat_prim_ha": 63620.74500550557
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2005,
+   "desmat_prim_ha": 54601.63459596554
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2006,
+   "desmat_prim_ha": 42330.35248355101
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2007,
+   "desmat_prim_ha": 32626.34341503909
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2008,
+   "desmat_prim_ha": 33067.10558188481
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2009,
+   "desmat_prim_ha": 33982.14143178713
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2010,
+   "desmat_prim_ha": 30964.255937152127
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2011,
+   "desmat_prim_ha": 31528.26547427977
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2012,
+   "desmat_prim_ha": 33181.347632061814
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2013,
+   "desmat_prim_ha": 44012.317332513434
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2014,
+   "desmat_prim_ha": 36143.119273156764
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2015,
+   "desmat_prim_ha": 35515.64058753662
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2016,
+   "desmat_prim_ha": 39794.25132974857
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2017,
+   "desmat_prim_ha": 32956.02416242683
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2018,
+   "desmat_prim_ha": 34805.08241855476
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2019,
+   "desmat_prim_ha": 36356.96594197388
+  },
+  {
+   "sojicultor_pre": 0,
+   "bioma": "Cerrado",
+   "ano": 2020,
+   "desmat_prim_ha": 41202.461584698656
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 1998,
+   "desmat_prim_ha": 216055.26617651916
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 1999,
+   "desmat_prim_ha": 223585.51265630318
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2000,
+   "desmat_prim_ha": 164719.81897338195
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2001,
+   "desmat_prim_ha": 158401.8431866383
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2002,
+   "desmat_prim_ha": 205635.96452249115
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2003,
+   "desmat_prim_ha": 341878.38762581686
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2004,
+   "desmat_prim_ha": 269029.3068280129
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2005,
+   "desmat_prim_ha": 205411.9133716077
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2006,
+   "desmat_prim_ha": 97073.1425862057
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2007,
+   "desmat_prim_ha": 74873.28293106114
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2008,
+   "desmat_prim_ha": 94191.17842726999
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2009,
+   "desmat_prim_ha": 35584.84028282476
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2010,
+   "desmat_prim_ha": 31767.685900256383
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2011,
+   "desmat_prim_ha": 54265.292340209766
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2012,
+   "desmat_prim_ha": 34905.861079162685
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2013,
+   "desmat_prim_ha": 47985.23974182694
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2014,
+   "desmat_prim_ha": 32121.67653471013
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2015,
+   "desmat_prim_ha": 44977.54749741212
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2016,
+   "desmat_prim_ha": 31892.559449572804
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2017,
+   "desmat_prim_ha": 32921.81562674556
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2018,
+   "desmat_prim_ha": 27299.38267418828
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2019,
+   "desmat_prim_ha": 41174.58137078239
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Amaz\u00f4nia",
+   "ano": 2020,
+   "desmat_prim_ha": 38796.25904590002
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 1998,
+   "desmat_prim_ha": 128387.83517224064
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 1999,
+   "desmat_prim_ha": 96185.28157265004
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2000,
+   "desmat_prim_ha": 84003.03296350701
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2001,
+   "desmat_prim_ha": 80456.51548048717
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2002,
+   "desmat_prim_ha": 84187.19249747913
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2003,
+   "desmat_prim_ha": 136999.97435431503
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2004,
+   "desmat_prim_ha": 128898.58070169663
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2005,
+   "desmat_prim_ha": 89355.08867760615
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2006,
+   "desmat_prim_ha": 58470.78031848759
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2007,
+   "desmat_prim_ha": 36761.98109794919
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2008,
+   "desmat_prim_ha": 38762.38839338373
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2009,
+   "desmat_prim_ha": 39721.67589227886
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2010,
+   "desmat_prim_ha": 31447.0302526062
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2011,
+   "desmat_prim_ha": 30639.45001025388
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2012,
+   "desmat_prim_ha": 36378.71820903929
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2013,
+   "desmat_prim_ha": 43311.77302534181
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2014,
+   "desmat_prim_ha": 42981.403557507314
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2015,
+   "desmat_prim_ha": 42831.869388470375
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2016,
+   "desmat_prim_ha": 37349.982094580075
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2017,
+   "desmat_prim_ha": 28857.804690850804
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2018,
+   "desmat_prim_ha": 35061.99194339596
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2019,
+   "desmat_prim_ha": 46737.28677368785
+  },
+  {
+   "sojicultor_pre": 1,
+   "bioma": "Cerrado",
+   "ano": 2020,
+   "desmat_prim_ha": 36711.72786733394
+  }
+ ],
+ "(9) x participa\u00e7\u00e3o da soja, com tend\u00eancia linear espec\u00edfica": {
+  "trat": {
+   "coef": -0.08913574264185135,
+   "ep": 0.1511251726561726,
+   "p": 0.5553153554068111
+  },
+  "tri_z": {
+   "coef": -0.3181263019134822,
+   "ep": 0.11434640876593512,
+   "p": 0.00540037997991516
+  },
+  "tend_z": {
+   "coef": 0.05185051755149629,
+   "ep": 0.01513314772683121,
+   "p": 0.0006118919437332337
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "(10) x sojicultor, com tend\u00eancia linear espec\u00edfica": {
+  "trat": {
+   "coef": 0.05835381019905072,
+   "ep": 0.201845208229461,
+   "p": 0.7725034868825842
+  },
+  "tri_soj": {
+   "coef": -0.3755369046174291,
+   "ep": 0.28206673067044014,
+   "p": 0.1830652885219779
+  },
+  "tend_soj": {
+   "coef": 0.06516964949064673,
+   "ep": 0.038049293812050376,
+   "p": 0.08675505223801361
+  },
+  "n": 4232,
+  "n_mun": 92
+ },
+ "evento_tripla_sojicultor": [
+  {
+   "ano": 1998,
+   "coef": -0.2495359358823817,
+   "ep": 0.512127453480059
+  },
+  {
+   "ano": 1999,
+   "coef": -0.22986412786451796,
+   "ep": 0.48110163884778845
+  },
+  {
+   "ano": 2000,
+   "coef": -0.27513616672144814,
+   "ep": 0.43303533047441817
+  },
+  {
+   "ano": 2001,
+   "coef": -0.5045566698436397,
+   "ep": 0.4205203324470477
+  },
+  {
+   "ano": 2002,
+   "coef": 0.05116283426403832,
+   "ep": 0.4166419490052333
+  },
+  {
+   "ano": 2003,
+   "coef": 0.33948343332312914,
+   "ep": 0.2767394754465121
+  },
+  {
+   "ano": 2004,
+   "coef": -0.024256155062892915,
+   "ep": 0.2077005198701664
+  },
+  {
+   "ano": 2005,
+   "coef": 0.0,
+   "ep": 0.0
+  },
+  {
+   "ano": 2006,
+   "coef": -0.19812807318317,
+   "ep": 0.3183731639074308
+  },
+  {
+   "ano": 2007,
+   "coef": 0.008051999251871209,
+   "ep": 0.33830371228196515
+  },
+  {
+   "ano": 2008,
+   "coef": 0.26122414087976314,
+   "ep": 0.388983534623667
+  },
+  {
+   "ano": 2009,
+   "coef": -0.26938853027384624,
+   "ep": 0.372858389927538
+  },
+  {
+   "ano": 2010,
+   "coef": -0.29345770194931275,
+   "ep": 0.3552585916578781
+  },
+  {
+   "ano": 2011,
+   "coef": 0.35270227429551365,
+   "ep": 0.3364751797476755
+  },
+  {
+   "ano": 2012,
+   "coef": -0.006689259451903372,
+   "ep": 0.36065871110446174
+  },
+  {
+   "ano": 2013,
+   "coef": 0.2998988363369202,
+   "ep": 0.3512951842568266
+  },
+  {
+   "ano": 2014,
+   "coef": 0.2624005414737529,
+   "ep": 0.4655866034778888
+  },
+  {
+   "ano": 2015,
+   "coef": 0.4986950230934859,
+   "ep": 0.47715769791177215
+  },
+  {
+   "ano": 2016,
+   "coef": 0.34707245789462143,
+   "ep": 0.5218768550005438
+  },
+  {
+   "ano": 2017,
+   "coef": 0.7886449540156366,
+   "ep": 0.42604820308599367
+  },
+  {
+   "ano": 2018,
+   "coef": 0.5752466568178578,
+   "ep": 0.583902843744037
+  },
+  {
+   "ano": 2019,
+   "coef": 0.43716711809642583,
+   "ep": 0.4693522120604808
+  },
+  {
+   "ano": 2020,
+   "coef": 0.7942787213697964,
+   "ep": 0.5112659046095858
+  }
+ ],
+ "evento_tripla_sojicultor_pre_p": 0.050561122836101355
+}
