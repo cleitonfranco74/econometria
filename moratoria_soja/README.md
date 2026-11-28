@@ -120,6 +120,46 @@ no bioma Amazônia, acordos da carne (TAC de 2009) e a própria moratória. Conc
 conjunto das políticas definidas pelo bioma do imóvel, e não o efeito isolado da moratória. Separá-la exige variação específica da
 soja: aptidão à soja dentro da parte amazônica, exposição às *tradings* (Trase) ou desmatamento convertido em soja como resultado.
 
+## 6b. Aptidão à soja: tripla diferença (`04a_heilmayr_pontos.py`, `04_aptidao_soja.py`)
+
+Ideia: DETER, embargos, Res. 3.545 e acordos da carne atingem toda terra no bioma Amazônia; a moratória só pesa onde a soja é
+viável. Dentro da divisa, compara-se terra apta e inapta à soja na parte amazônica e na parte de cerrado do mesmo município.
+
+Dados: amostra de pontos de Heilmayr et al. (2020; Harvard Dataverse doi:10.7910/DVN/LE42B1), 1,17 milhão de pontos com vegetação
+nativa em 2000, com ano de desmatamento (MapBiomas col. 2, 2001–2016), bioma e aptidão agrícola (Soares-Filho et al., 2014:
+inapto vs. apto/muito apto). Divisa: 60.397 pontos em 91 municípios. Unidade: município × bioma × aptidão × ano; Poisson com
+exposição = pontos ainda com vegetação; EP por município.
+
+| Especificação | Coef. | EP | p | Efeito |
+|---|---|---|---|---|
+| Divisa, terra inapta: Amazônia × pós-2006 | +0,107 | 0,110 | 0,33 | n.s. |
+| Divisa, terra apta: Amazônia × pós-2006 | −0,118 | 0,082 | 0,15 | n.s. |
+| **Divisa, tripla: Amazônia × apta × pós-2006** (EF célula, mun × bioma × ano, mun × aptidão × ano) | **−0,150** | 0,156 | 0,34 | −14%, n.s. |
+| Divisa, tripla, pós-2009 | −0,121 | 0,164 | 0,46 | n.s. |
+| Divisa, tripla, sem áreas protegidas e TIs | −0,303 | 0,197 | 0,12 | −26%, n.s. |
+| Todos os municípios (Amazônia + Cerrado), tripla, EF mun × ano e aptidão × UF × ano | −0,090 | 0,075 | 0,23 | n.s. |
+| Divisa, tripla com GAEZ (FAO) acima da mediana | +0,958 | 0,525 | 0,07 | instável: só 506 células |
+
+Taxa anual de desmatamento na divisa (% dos pontos ainda com vegetação):
+
+| Parte | Aptidão | 2001–05 | 2006–16 | Variação |
+|---|---|---|---|---|
+| Cerrado | inapta | 2,41 | 1,06 | −56% |
+| Cerrado | apta | 2,59 | 0,96 | −63% |
+| Amazônia | inapta | 2,01 | 0,80 | −60% |
+| Amazônia | apta | 3,25 | 1,05 | −68% |
+
+Leitura:
+- Não há queda específica da terra apta à soja na parte amazônica que seja estatisticamente distinguível; o ponto estimado (−14% a
+  −26%) vai na direção esperada, mas o estudo de evento tem pré-tendência (coeficientes positivos em 2002–2003; teste conjunto
+  pré-2005 p = 0,003), o que impede leitura causal (`resultados/fig_evento_aptidao.png`).
+- **Discrepância a resolver**: nesta amostra, o efeito do bioma na divisa (as duas aptidões juntas) é pequeno (−10%, p = 0,13),
+  contra −48% com o MapBiomas col. 11 no mesmo período 2001–2016 (−56% em 1995–2020). Candidatos: mapa de biomas (a moratória
+  usa o IBGE 2004; o MapBiomas col. 11 usa o IBGE 2019, que deslocou a divisa), coleção do MapBiomas (2 vs. 11), e medida
+  (taxa por ponto em risco vs. hectares). Até resolver, o −56% não deve ser tratado como estimativa robusta.
+- Conclusão provisória: com aptidão, a evidência de um efeito próprio da moratória dentro da divisa é fraca; a queda no bioma é
+  ampla e atinge também terra inapta à soja, padrão mais compatível com políticas gerais de comando e controle.
+
 ## 7. Próximos passos
 
 1. Transições pastagem → soja por bioma (estatísticas de transição do MapBiomas) e rebanho bovino (PPM) para o deslocamento indireto.
@@ -131,6 +171,7 @@ soja: aptidão à soja dentro da parte amazônica, exposição às *tradings* (T
 ## 8. Referências e recursos
 
 - Gibbs, H. K. et al. (2015). Brazil's Soy Moratorium. *Science*, 347(6220), 377–378. doi:10.1126/science.aaa0181
+- Soares-Filho, B. et al. (2014). Cracking Brazil's Forest Code. *Science*, 344(6182), 363–364. doi:10.1126/science.1246663
 - Heilmayr, R., Rausch, L. L., Munger, J., Gibbs, H. K. (2020). Brazil's Amazon Soy Moratorium reduced deforestation.
   *Nature Food*, 1(12), 801–810. doi:10.1038/s43016-020-00194-5 — dados de replicação: Harvard Dataverse, doi:10.7910/DVN/LE42B1;
   replicação parcial em github.com/Liamxu0106/ASM-replication
