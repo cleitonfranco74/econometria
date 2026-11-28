@@ -9,7 +9,7 @@ versão em português.
 **Title:** Forest or Policy? Revisiting the Soy Moratorium
 
 **Authors (nesta ordem):**
-1. Cleiton Franco — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro — corresponding author
+1. Cleiton Franco — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro — corresponding author (cleitonfranco@unemat.br)
 2. Wylmor Dalfovo — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro
 3. Lindomar Pegorini — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro
 
@@ -34,7 +34,6 @@ Land Use / Forestry.
 - [ ] Criar ou entrar na conta SSRN de Cleiton Franco (autor que submete e corresponde); incluir os coautores pelo e-mail deles
       (o SSRN envia convite a cada um).
 - [ ] Confirmar que Wylmor Dalfovo e Lindomar Pegorini concordam com a submissão e com a ordem de autoria.
-- [ ] Decidir se o e-mail do autor correspondente deve aparecer no PDF (hoje a nota de rodapé diz só "Corresponding author").
 - [ ] Conferir as referências citadas de memória: Gibbs et al. (2015), Heilmayr et al. (2020), Soares-Filho et al. (2014),
       Santos Silva e Tenreyro (2006), Correia et al. (2020), IBGE (2004, 2019) e a data de corte de julho de 2008 adotada em 2016.
 - [ ] Ler o PDF final inteiro.
