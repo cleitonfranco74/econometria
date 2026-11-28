@@ -77,3 +77,9 @@ Conclusões), anônima, com referências em ABNT. Para gerar o Word:
 cd paper && python gera_paper.py rea && python rea/monta_docx.py
 ```
 Saídas: `paper/rea/REA_manuscrito.docx` (sem identificação dos autores, para avaliação cega) e `paper/rea/REA_folha_de_rosto.docx`.
+
+## Pacote de replicação em Stata (`replicacao_stata/`, `replicacao_armas_stata.zip`)
+
+Bases `.dta`, do-file com as Tabelas 1 a 7 e as Figuras 1 a 6 e guia (`replicacao_stata/LEIAME.md`). A base foi verificada
+reestimando 19 resultados do paper a partir do `.dta`; o do-file não foi executado em Stata. Ficha de submissão ao SSRN em
+`paper/SSRN_submissao.md`.
