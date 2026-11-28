@@ -25,7 +25,7 @@ Amazon–Cerrado Border and the Soy Moratorium*).
 | `dados/mor_divisa_2019.dta` | parte amazônica e parte de cerrado (mapa 2019) dos 92 municípios da divisa × ano, 1995–2024 (MapBiomas col. 11) |
 | `dados/mor_pontos_celulas.dta` | células município × parte (mapa 2004) × aptidão à soja × área protegida × ano, 2001–2016, com pontos desmatados (`y`) e pontos com vegetação nativa no início do ano (`risco`), a partir da amostra de Heilmayr et al. (2020) |
 | `mapa/` | malha municipal simplificada (`municipios.shp`) e linhas da divisa Amazônia–Cerrado pelos mapas de 2004 e 2019 (`linhas.dta`) para a Figura 1 |
-| `graficos_paper/` | figuras do paper, para comparar com as geradas pelo do-file |
+| `graficos_paper/` | figuras do paper, para comparar com as geradas pelo do-file (mesmos nomes de arquivo; `fig3_evento_divisa` é a Figura 2 do PDF, e assim por diante) |
 | `00_monta_bases.py` | script (Python) que gera as bases a partir dos dados processados do projeto |
 
 Todas as variáveis têm rótulo (`describe` em cada base).
@@ -35,11 +35,11 @@ Todas as variáveis têm rótulo (`describe` em cada base).
 | Paper | Seção do do-file |
 |---|---|
 | Tabela 2 (soja e desmatamento antes e depois) | TABELA 2 |
-| Tabela 3 (desenho da divisa, mapas 2019 e 2004) e Figura 3 | TABELA 3, FIGURA 3 |
-| Tabela 4 (fronteira legal × fronteira ecológica) e Figura 4 | TABELA 4, FIGURA 4 |
-| Tabela 5 (aptidão à soja), Tabela 6 (taxas) e Figura 5 | TABELA 5, TABELA 6, FIGURA 5 |
+| Tabela 3 (desenho da divisa, mapas 2019 e 2004) e Figura 2 | TABELA 3, FIGURA 2 |
+| Tabela 4 (fronteira legal × fronteira ecológica) e Figura 3 | TABELA 4, FIGURA 3 |
+| Tabela 5 (aptidão à soja), Tabela 6 (taxas) e Figura 4 | TABELA 5, TABELA 6, FIGURA 4 |
 | Tabela 7 (atividade predominante e uso da terra) | TABELA 7 |
-| Tabela 8 (pecuária na fronteira legal) e Figura 6 | TABELA 8, FIGURA 6 |
+| Tabela 8 (pecuária na fronteira legal) e Figura 5 | TABELA 8, FIGURA 5 |
 | Figura 1 (mapa) | GRÁFICOS — Figura 1 |
 
 A Tabela 1 do paper (políticas e seu alcance) é descritiva e não envolve dados.

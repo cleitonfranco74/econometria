@@ -99,7 +99,7 @@ estimates table t3_c4 t3_c5 t3_c6, keep(trat) b(%9.3f) se(%9.3f) stats(N)
 
 
 /*------------------------------------------------------------------------------
-  FIGURA 3 — Estudo de evento do desenho da divisa (base 2005)
+  FIGURA 2 — Estudo de evento do desenho da divisa (base 2005)
 ------------------------------------------------------------------------------*/
 use "$D/mor_divisa_2019.dta", clear
 keep if inrange(ano, 1998, 2020)
@@ -140,7 +140,7 @@ ppmlhdfe desmat_prim_ha s04_pos s19_pos, absorb(cod_ibge uf_ano) vce(cluster cod
 estimates store t4_c3
 estimates table t4_c1 t4_c2 t4_c3, b(%9.3f) se(%9.3f) stats(N)
 
-* FIGURA 4 — estudo de evento com as duas participações (1998-2020, base 2005)
+* FIGURA 3 — estudo de evento com as duas participações (1998-2020, base 2005)
 keep if ano >= 1998
 forvalues t = 1998/2020 {
     if `t' != 2005 {
@@ -189,7 +189,7 @@ gen taxa = 100 * y / risco
 list amaz2004 apto periodo taxa, noobs
 restore
 
-* FIGURA 5 — estudo de evento da tripla diferença (base 2005)
+* FIGURA 4 — estudo de evento da tripla diferença (base 2005)
 forvalues t = 2001/2016 {
     if `t' != 2005 gen z`t' = amaz2004 * apto * (ano == `t')
 }
@@ -274,7 +274,7 @@ foreach p in "" "09" {
 estimates table t8_todos t8_pec t8_agr t8_int, keep(trat tri) b(%9.3f) se(%9.3f) p(%9.3f) stats(N)
 estimates table t809_todos t809_pec t809_agr t809_int, keep(trat09 tri09) b(%9.3f) se(%9.3f) p(%9.3f) stats(N)
 
-* FIGURA 6 — estudo de evento por grupo (base 2005)
+* FIGURA 5 — estudo de evento por grupo (base 2005)
 forvalues t = 2001/2016 {
     if `t' != 2005 gen e`t' = amaz2004 * (ano == `t')
 }
@@ -284,7 +284,7 @@ ppmlhdfe y e* if pec_mun == 0, absorb(parte cod_ibge#ano) exposure(risco) vce(cl
 estimates store f6_agr
 
 /*------------------------------------------------------------------------------
-  GRÁFICOS — estudos de evento (Figuras 3 a 6) e mapa (Figura 1)
+  GRÁFICOS — mapa (Figura 1) e estudos de evento (Figuras 2 a 5)
 ------------------------------------------------------------------------------*/
 * Guarda os coeficientes de um estudo de evento num arquivo (2005 = referência)
 capture program drop evcoef
@@ -328,7 +328,7 @@ program define evgraf
 end
 
 tempfile a b
-* Figura 3: divisa com as partes pelo mapa de 2019 (série 1) e de 2004 (série 2)
+* Figura 2: divisa com as partes pelo mapa de 2019 (série 1) e de 2004 (série 2)
 evcoef, est(f3_mapa2019) prefix(e) from(1998) to(2020) serie(1) file(`a')
 evcoef, est(f3_mapa2004) prefix(e) from(2001) to(2016) serie(2) file(`b')
 use `a', clear
@@ -337,7 +337,7 @@ tempfile f3
 save `f3'
 evgraf using `f3', nome(fig3_evento_divisa) leg1("Partes pelo mapa de 2019 (MapBiomas col. 11, hectares)") leg2("Partes pelo mapa de 2004 (pontos, taxa)")
 
-* Figura 4: participações pelo mapa de 2004 (série 1) e de 2019 (série 2), estimadas juntas
+* Figura 3: participações pelo mapa de 2004 (série 1) e de 2019 (série 2), estimadas juntas
 evcoef, est(f4) prefix(L) from(1998) to(2020) serie(1) file(`a')
 evcoef, est(f4) prefix(E) from(1998) to(2020) serie(2) file(`b')
 use `a', clear
@@ -346,11 +346,11 @@ tempfile f4
 save `f4'
 evgraf using `f4', nome(fig4_evento_legal_ecologica) leg1("Participação pelo mapa de 2004 (fronteira legal)") leg2("Participação pelo mapa de 2019 (fronteira ecológica)")
 
-* Figura 5: tripla diferença por aptidão à soja
+* Figura 4: tripla diferença por aptidão à soja
 evcoef, est(f5) prefix(z) from(2001) to(2016) serie(1) file(`a')
 evgraf using `a', nome(fig5_evento_aptidao)
 
-* Figura 6: fronteira legal, municípios pecuaristas (série 1) e agrícolas (série 2)
+* Figura 5: fronteira legal, municípios pecuaristas (série 1) e agrícolas (série 2)
 evcoef, est(f6_pec) prefix(e) from(2001) to(2016) serie(1) file(`a')
 evcoef, est(f6_agr) prefix(e) from(2001) to(2016) serie(2) file(`b')
 use `a', clear
