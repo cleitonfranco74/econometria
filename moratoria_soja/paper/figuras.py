@@ -23,18 +23,18 @@ mun['code_muni'] = mun.code_muni.astype(int); mun = mun.merge(b, on='code_muni')
 dv = mun[mun.div2004 | mun.div2019].copy(); dv['dif'] = (dv.a2019 - dv.a2004) * 100
 xmin, ymin, xmax, ymax = dv.total_bounds
 fig, ax = plt.subplots(figsize=(6.3, 6.3))
-mun.plot(ax=ax, color='#f2f2f2', edgecolor='white', lw=.2)
-dv.plot(ax=ax, column='dif', cmap='RdBu', vmin=-60, vmax=60, edgecolor='grey', lw=.2, legend=True,
+mun.plot(ax=ax, color='#f2f2f2', edgecolor='white', lw=.2, rasterized=True)
+dv.plot(ax=ax, column='dif', cmap='RdBu', vmin=-60, vmax=60, edgecolor='grey', lw=.2, legend=True, rasterized=True,
         legend_kwds={'label': T('Participação amazônica: mapa 2019 − mapa 2004 (p.p.)', 'Amazon share: 2019 map − 2004 map (p.p.)'), 'shrink': .6, 'orientation': 'horizontal', 'pad': .03})
 for ano, cor, ls in [(2004, 'black', '-'), (2019, LA, '--')]:
     bi = gpd.read_file(G / f'biomes_{ano}.gpkg')
     am = bi[bi.name_biome == 'Amazônia'].geometry.union_all(); ce = bi[bi.name_biome == 'Cerrado'].geometry.union_all()
-    gpd.GeoSeries([am.boundary.intersection(ce.buffer(0.02))], crs=bi.crs).plot(ax=ax, color=cor, lw=1.1, ls=ls)  # só a divisa Amazônia-Cerrado
+    gpd.GeoSeries([am.boundary.intersection(ce.buffer(0.02))], crs=bi.crs).plot(ax=ax, color=cor, lw=1.1, ls=ls, rasterized=True)  # só a divisa Amazônia-Cerrado
 ax.plot([], [], color='black', lw=1.1, label=T('Limite do bioma Amazônia, IBGE 2004 (fronteira legal)', 'Amazon biome boundary, IBGE 2004 (legal boundary)'))
 ax.plot([], [], color=LA, lw=1.1, ls='--', label=T('Limite do bioma Amazônia, IBGE 2019 (fronteira ecológica)', 'Amazon biome boundary, IBGE 2019 (ecological boundary)'))
 ax.legend(loc='lower left', fontsize=7, frameon=True)
 ax.set_xlim(xmin - .5, xmax + .5); ax.set_ylim(ymin - .5, ymax + .5); ax.set_axis_off()
-fig.tight_layout(); fig.savefig(F / 'fig1_mapa_divisas.pdf'); plt.close()
+fig.tight_layout(); fig.savefig(F / 'fig1_mapa_divisas.pdf', dpi=300); plt.close()
 
 # Figura 2: trajetórias do desmatamento nas partes dos municípios da divisa (mapa 2019) e soja
 d = pd.read_csv(D / 'painel_municipio_bioma_ano.csv')
