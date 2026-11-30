@@ -133,7 +133,7 @@ def par(txt, bold=False, center=False):
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT; p.paragraph_format.first_line_indent = Cm(0)
 par('ARMAS NO CAMPO: FLEXIBILIZAÇÃO DO ACESSO A ARMAS E HOMICÍDIOS NA FRONTEIRA AGRÍCOLA BRASILEIRA', bold=True, center=True)
 par('Folha de rosto — identificação dos autores', center=True)
-for nome, extra in [('Ricardo Alves dos Santos', ' Autor correspondente. E-mail: ricardo.alves@unemat.br'), ('Cleiton Franco', ''),
+for nome, extra in [('Ricardo Alves dos Santos', ''), ('Cleiton Franco', ' Autor correspondente. E-mail: cleitonfranco@unemat.br'),
                     ('Wylmor Dalfovo', ''), ('Lindomar Pegorini', '')]:
     par(f'{nome} — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro.{extra}')
 par('Disponibilidade de dados: todos os dados utilizados são públicos; os códigos de montagem do painel e de estimação estão disponíveis mediante solicitação ao autor correspondente.')

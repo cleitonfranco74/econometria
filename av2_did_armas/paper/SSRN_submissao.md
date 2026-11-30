@@ -8,8 +8,8 @@ inglês alcança mais leitores. A versão em português (`paper_pt.pdf`) pode se
 **Title:** Guns in the Countryside: Firearm Deregulation and Homicides on Brazil's Agricultural Frontier
 
 **Authors (nesta ordem):**
-1. Ricardo Alves dos Santos — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro — corresponding author (ricardo.alves@unemat.br)
-2. Cleiton Franco — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro
+1. Ricardo Alves dos Santos — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro
+2. Cleiton Franco — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro — corresponding author (cleitonfranco@unemat.br)
 3. Wylmor Dalfovo — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro
 4. Lindomar Pegorini — Universidade do Estado de Mato Grosso (UNEMAT), Inovapro
 
@@ -31,7 +31,7 @@ Agricultural and Natural Resource Economics.
 
 ## Antes de enviar
 
-- [ ] A submissão deve ser feita pela conta SSRN de Ricardo Alves dos Santos (autor correspondente) ou por outro coautor,
+- [ ] A submissão deve ser feita pela conta SSRN de Cleiton Franco (autor correspondente) ou por outro coautor,
       incluindo os demais pelo e-mail de cada um (o SSRN envia convite a cada coautor).
 - [ ] Confirmar que todos os coautores concordam com a submissão e com a ordem de autoria.
 - [ ] Ler o PDF final inteiro.
