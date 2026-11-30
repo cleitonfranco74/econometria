@@ -38,6 +38,7 @@ Todas as variáveis têm rótulo (`describe` em cada base).
 | Tabela 5 (aptidão à soja), Tabela 6 (taxas) e Figura 4 | TABELA 5, TABELA 6, FIGURA 4 |
 | Tabela 7 (atividade predominante e uso da terra) | TABELA 7 |
 | Tabela 8 (pecuária na fronteira legal) e Figura 5 | TABELA 8, FIGURA 5 |
+| Tabela 9 (cronologia: só a moratória, 2006–2008, e depois da restrição de crédito, 2009 em diante) | TABELA 9 |
 | Figura 1 (mapa) | GRÁFICOS — Figura 1 |
 
 A Tabela 1 do paper (políticas e seu alcance) é descritiva e não envolve dados.
@@ -46,7 +47,7 @@ A Tabela 1 do paper (políticas e seu alcance) é descritiva e não envolve dado
 
 As bases foram verificadas reestimando, em Python (pyfixest), cada especificação do do-file a partir **apenas** dos arquivos
 `.dta` deste pacote: os 32 coeficientes e erros-padrão das Tabelas 3, 4, 5, 7 e 8, as médias da Tabela 2 e as taxas da Tabela 6
-coincidem com os valores do paper.
+coincidem com os valores do paper. A Tabela 9 foi estimada diretamente a partir das bases `.dta` do pacote (script `08_cronologia_credito.py`).
 
 O do-file em si não foi executado, porque não havia Stata disponível. Ao rodá-lo, espere:
 - **coeficientes iguais** aos do paper;

@@ -283,6 +283,43 @@ ppmlhdfe y e* if pec_mun == 0, absorb(parte cod_ibge#ano) exposure(risco) vce(cl
 estimates store f6_agr
 
 /*------------------------------------------------------------------------------
+  TABELA 9 — Cronologia: só a moratória (2006-2008) x depois da restrição de
+  crédito rural (Res. CMN 3.545, obrigatória em jul/2008) e dos acordos da carne
+  (2009 em diante). Painel A: mapa 2019 (MapBiomas). Painel B: mapa 2004 (pontos).
+------------------------------------------------------------------------------*/
+use "$D/mor_divisa_2019.dta", clear
+keep if inrange(ano, 1998, 2020)
+gen p1 = parte_amazonia * inrange(ano, 2006, 2008)
+gen p2 = parte_amazonia * (ano >= 2009)
+egen parte = group(cod_ibge parte_amazonia)
+ppmlhdfe desmat_prim_ha p1 p2,                  absorb(parte cod_ibge#ano) vce(cluster cod_ibge)
+estimates store t9a_todos
+test p1 = p2
+ppmlhdfe desmat_prim_ha p1 p2 if pec_part == 1, absorb(parte cod_ibge#ano) vce(cluster cod_ibge)
+estimates store t9a_pec
+test p1 = p2
+ppmlhdfe desmat_prim_ha p1 p2 if pec_part == 0, absorb(parte cod_ibge#ano) vce(cluster cod_ibge)
+estimates store t9a_agr
+test p1 = p2
+
+use "$D/mor_pontos_celulas.dta", clear
+keep if div2004 == 1
+collapse (sum) y risco (max) pec_mun, by(cod_ibge amaz2004 ano)
+gen p1 = amaz2004 * inrange(ano, 2006, 2008)
+gen p2 = amaz2004 * (ano >= 2009)
+egen parte = group(cod_ibge amaz2004)
+ppmlhdfe y p1 p2,                 absorb(parte cod_ibge#ano) exposure(risco) vce(cluster cod_ibge)
+estimates store t9b_todos
+test p1 = p2
+ppmlhdfe y p1 p2 if pec_mun == 1, absorb(parte cod_ibge#ano) exposure(risco) vce(cluster cod_ibge)
+estimates store t9b_pec
+test p1 = p2
+ppmlhdfe y p1 p2 if pec_mun == 0, absorb(parte cod_ibge#ano) exposure(risco) vce(cluster cod_ibge)
+estimates store t9b_agr
+test p1 = p2
+estimates table t9a_todos t9a_pec t9a_agr t9b_todos t9b_pec t9b_agr, keep(p1 p2) b(%9.3f) se(%9.3f) stats(N)
+
+/*------------------------------------------------------------------------------
   GRÁFICOS — mapa (Figura 1) e estudos de evento (Figuras 2 a 5)
 ------------------------------------------------------------------------------*/
 * Guarda os coeficientes de um estudo de evento num arquivo (2005 = referência)
